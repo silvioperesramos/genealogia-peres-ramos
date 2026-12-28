@@ -1,13 +1,35 @@
-# Árvore Peres Ramos
+# Árvore Peres Ramos — atualização de 28/12/2026
 
-Pessoa de referência: Silvio Roberto Peres Ramos. Ramos e Nadotti pelo lado do pai, Peres (Alcaraz), Bergamo e Martins pelo lado da mãe.
+Pessoa de referência: Silvio Roberto Peres Ramos. Ramos e Nadotti pelo lado paterno; Peres, Alcaraz, Bergamo e Martins pelo lado materno.
 
-- **Arquivos:** `familia.json` (os dados), `evidencias/` (imagens dos papéis e capturas) e `para-a-familia.html` (a página, para abrir no navegador).
-- **Pessoas vivas:** só o nome. Nenhuma data, lugar ou nota.
-- **Provado por papel:** Juan Alcaraz Jordán é filho de Juan Antonio Alcaraz Ramos e Isabel Jordán Montero (certidão de Lorca, emitida em 1910 para emigração). Os avós dele aparecem na mesma certidão, mas a cópia é rasgada: provável.
-- **Provável:** João Angelo Bergamo, filho de Angelo Bergamo e Catharina Pianca (perfis do FamilySearch, árvore de terceiros, mais o relato da família).
-- **Conflito aberto:** os pais de Catarina Pianca. A família diz Pietro Pianca e Magdalena. Um perfil diz Angelo Pianca e Maddalena Florian. Decide o batismo dela em Losson (Meolo) ou o casamento de 1891 em Campinas.
-- **Pistas, ainda sem papel:** os ramos de Portugal (Martins, Aníbal) e de Treviso (Trevisiol), e os Bergamo de Michele e Maria Fontana.
-- **Papéis que mais ajudam:** óbito e nascimento dos bisavós Alcaraz e Peres, para ligar a certidão de Lorca à linha brasileira, e o casamento de 1891 de Angelo e Catarina.
+**Esta versão pública tem 56 pessoas e 59 referências de documentação/pesquisa.** A versão privada contém 71 pessoas. Novos colaterais sem evidência segura de idade histórica ou falecimento não foram publicados. A visualização compartilhável anonimiza as pessoas que podem estar vivas; seus dados recentes ficam fora do JSON público.
 
-Para começar a sua a partir daqui, veja o [README](../../README.md).
+## Arquivos
+
+- `familia.json`: base compatível com os campos descritos em `referencias/09-pagina.md`.
+- `para-a-familia.html`: visualização pública autônoma, com árvore circular, cidades quando conhecidas, fontes, cronologia, lugares, livro e questões abertas.
+- `evidencias/`: certidão histórica de Lorca e fotografias das duas inscrições funerárias; revisar antes de publicar. As fotos de árvores familiares e capturas contendo possíveis pessoas vivas não foram incorporadas a este pacote.
+
+## Principais avanços e limites
+
+- **Agostina Perez Martinez**: lápide indica nascimento em 15/05/1906 e falecimento em 09/04/1973. Pais e naturalidade seguem desconhecidos. Rosa Martinez Corrêa aparece na mesma placa, sem filiação demonstrada.
+- **Juan Alcaraz Jordán / João Alcarás Jordan**: certidão de Lorca registra 13/06/1900; lápide indica 13/01/1900 e falecimento em 30/12/1974. O mês da certidão foi mantido como preferencial; divergência anotada.
+- **Walter Alcaras Peres**: perfil colaborativo indica nascimento em Valparaíso (1937), óbito em Catanduva (2009), e sepultamento em Irapuã. Certidão civil pendente.
+- **Bergamo e Pianca**: os perfis de Angelo, Catharina, Antonio e Rosa Trevisiol apoiam a pesquisa italiana. O conflito sobre os pais de Catharina permanece aberto. Michele Bergamo e Maria Fontana são pistas da geração precedente.
+- **Martins e Costa**: os perfis sugerem origem portuguesa, José Joaquim Martins e Guilhermina da Conceição Costa, e seus ascendentes. A filiação ainda precisa de atos originais; não se presume comprovação.
+- **Imigração espanhola**: duas homônimas de Agustina Perez Martinez encontradas na Hospedaria foram descartadas por incompatibilidade de idade.
+
+A certidão espanhola identifica os pais de Juan. Não confunda a confirmação desses dois vínculos com a prova do elo entre Juan e as gerações brasileiras. A nota de cada ligação no JSON é independente das datas, relatos e fotografias.
+
+## Regenerar no modelo original
+
+Na raiz do repositório:
+
+```bash
+python3 ferramentas/montar.py familias/peres-ramos/familia.json --so-conferir
+python3 ferramentas/montar.py familias/peres-ramos/familia.json familias/peres-ramos/para-a-familia.html --compartilhar
+```
+
+A página incluída no pacote é uma visualização pública compatível com essa base, produzida separadamente; o comando acima permite continuar usando sempre o modelo original.
+
+Consulte [o README principal](../../README.md) e o [SKILL.md](../../SKILL.md).
