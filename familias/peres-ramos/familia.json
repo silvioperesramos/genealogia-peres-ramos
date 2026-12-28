@@ -1,0 +1,844 @@
+{
+ "titulo": "Família Ramos, Nadotti, Alcaraz, Peres e Bergamo",
+ "raiz": "silvio",
+ "capa": {
+  "titulo": "Peres, Ramos, Nadotti, Alcaraz e Bergamo",
+  "subtitulo": "Árvore compartilhada pela família. Pessoas vivas aparecem só com o nome."
+ },
+ "pessoas": [
+  {
+   "id": "silvio",
+   "nome": "Silvio Roberto Peres Ramos",
+   "sexo": "M",
+   "vivo": true,
+   "pai": "silvio-pai",
+   "ligacao_pai": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   },
+   "mae": "silvia",
+   "ligacao_mae": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   }
+  },
+  {
+   "id": "silvio-pai",
+   "nome": "Silvio Roberto Ramos",
+   "sexo": "M",
+   "vivo": true,
+   "conjuges": [
+    "silvia"
+   ],
+   "pai": "nelson",
+   "ligacao_pai": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   },
+   "mae": "josefa",
+   "ligacao_mae": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   }
+  },
+  {
+   "id": "silvia",
+   "nome": "Silvia Maria Peres",
+   "sexo": "F",
+   "vivo": true,
+   "conjuges": [
+    "silvio-pai"
+   ],
+   "pai": "walter",
+   "ligacao_pai": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   },
+   "mae": "eunice",
+   "ligacao_mae": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   }
+  },
+  {
+   "id": "nelson",
+   "nome": "Nelson da Silva Ramos",
+   "sexo": "M",
+   "vivo": true,
+   "conjuges": [
+    "josefa"
+   ],
+   "pai": "narciso",
+   "ligacao_pai": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda.",
+    "falta": "Certidão de nascimento de [vivo] em inteiro teor, que traz os pais."
+   },
+   "mae": "osmira",
+   "ligacao_mae": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda.",
+    "falta": "Mesma certidão de nascimento."
+   }
+  },
+  {
+   "id": "josefa",
+   "nome": "Josefá Aparecida Nadotti",
+   "sexo": "F",
+   "vivo": true,
+   "conjuges": [
+    "nelson"
+   ],
+   "pai": "gilberto",
+   "ligacao_pai": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda.",
+    "falta": "Certidão de nascimento de Josefa em inteiro teor."
+   },
+   "mae": "geni",
+   "ligacao_mae": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda.",
+    "falta": "Mesma certidão de nascimento."
+   }
+  },
+  {
+   "id": "walter",
+   "nome": "Walter Alcaras Peres",
+   "sexo": "M",
+   "vivo": true,
+   "conjuges": [
+    "eunice"
+   ],
+   "pai": "juan",
+   "ligacao_pai": {
+    "nivel": "familia",
+    "porque": "A família conta que Juan Alcaraz Jordán e Agostinha Peres são os pais. A certidão de Lorca é de um Juan com esse nome, guardada pela família, mas não cita [vivo].",
+    "falta": "Óbito de Juan Alcaraz Jordán ou nascimento de [vivo]. O que citar Juan Antonio Alcaraz Ramos e Isabel Jordán liga a certidão de Lorca a [vivo]."
+   },
+   "mae": "agostinha",
+   "ligacao_mae": {
+    "nivel": "familia",
+    "porque": "A família conta que Juan Alcaraz Jordán e Agostinha Peres são os pais. A certidão de Lorca é de um Juan com esse nome, guardada pela família, mas não cita [vivo].",
+    "falta": "Óbito de Agostinha (traz os pais dela, a idade e o lugar de nascimento) ou o nascimento de [vivo]."
+   }
+  },
+  {
+   "id": "eunice",
+   "nome": "Eunice Bergamo",
+   "sexo": "F",
+   "vivo": true,
+   "conjuges": [
+    "walter"
+   ],
+   "pai": "joao-angelo",
+   "ligacao_pai": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda.",
+    "falta": "Certidão de nascimento de [vivo] em inteiro teor."
+   },
+   "mae": "justina",
+   "ligacao_mae": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda.",
+    "falta": "Mesma certidão de nascimento."
+   }
+  },
+  {
+   "id": "narciso",
+   "nome": "Narciso da Silva Ramos",
+   "sexo": "M",
+   "conjuges": [
+    "osmira"
+   ]
+  },
+  {
+   "id": "osmira",
+   "nome": "Osmira",
+   "sexo": "F",
+   "conjuges": [
+    "narciso"
+   ],
+   "duvidas": [
+    "Sobrenome e família de origem não aparecem na árvore."
+   ]
+  },
+  {
+   "id": "gilberto",
+   "nome": "Gilberto Nadotti",
+   "sexo": "M",
+   "conjuges": [
+    "geni"
+   ],
+   "pai": "joao-nadotti",
+   "ligacao_pai": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda.",
+    "falta": "Casamento de Gilberto com Geni ou o nascimento civil de Josefa, que citam os pais dele."
+   },
+   "mae": "carolina",
+   "ligacao_mae": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda.",
+    "falta": "Mesmos papéis."
+   }
+  },
+  {
+   "id": "geni",
+   "nome": "Geni Rufina Losana Nadotti",
+   "sexo": "F",
+   "conjuges": [
+    "gilberto"
+   ],
+   "duvidas": [
+    "Sobrenome de solteira aparece como Losana; pode ser Lozano. Pais não identificados."
+   ]
+  },
+  {
+   "id": "juan",
+   "nome": "Juan Alcaraz Jordán",
+   "sexo": "M",
+   "conjuges": [
+    "agostinha"
+   ],
+   "nasc": {
+    "ano": 1900,
+    "aprox": true,
+    "texto": "Nasce em Lorca, Murcia, às nove da manhã de 13 de junho.",
+    "lugar": "lorca",
+    "docs": [
+     "lorca-1900"
+    ]
+   },
+   "fatos": [
+    {
+     "ano": 1910,
+     "aprox": true,
+     "texto": "Ganha em Lorca a certidão de nascimento, emitida para fins de emigração.",
+     "lugar": "lorca",
+     "docs": [
+      "lorca-1900"
+     ]
+    }
+   ],
+   "duvidas": [
+    "Em que ano veio para o Brasil? A certidão foi emitida para emigração em 1910, mas isso não prova que ele embarcou.",
+    "Grafias a testar: Alcaraz, Alcarás, Alcaras; Jordán, Jordan, Jordão."
+   ],
+   "pai": "juan-antonio",
+   "ligacao_pai": {
+    "nivel": "provado",
+    "porque": "A certidão de Lorca diz que ele é filho legítimo de Juan Antonio Alcaraz Ramos e Isabel Jordán Montero.",
+    "contra": "Cópia fotografada e rasgada. O ano de nascimento termina em 'novecientos', sem unidade legível. Ser o pai de [vivo] depende do relato da família.",
+    "docs": [
+     "lorca-1900"
+    ]
+   },
+   "mae": "isabel",
+   "ligacao_mae": {
+    "nivel": "provado",
+    "porque": "A certidão de Lorca diz que ele é filho legítimo de Juan Antonio Alcaraz Ramos e Isabel Jordán Montero.",
+    "contra": "Cópia fotografada e rasgada. O ano de nascimento termina em 'novecientos', sem unidade legível. Ser o pai de [vivo] depende do relato da família.",
+    "docs": [
+     "lorca-1900"
+    ]
+   }
+  },
+  {
+   "id": "agostinha",
+   "nome": "Agostinha Peres",
+   "sexo": "F",
+   "conjuges": [
+    "juan"
+   ],
+   "duvidas": [
+    "Pais, nascimento, morte e origem desconhecidos. Nenhum papel lido sobre ela.",
+    "A edição 8 a chama de companheira de Juan. Se não casaram no civil, a filiação de [vivo] só aparece no nascimento dele e no óbito dela.",
+    "Grafias a testar: Agostinha, Agostina, Agustina; Peres, Pérez, Perez, Pires.",
+    "Não presumir se era brasileira, espanhola ou portuguesa."
+   ]
+  },
+  {
+   "id": "joao-angelo",
+   "nome": "João Angelo Bergamo",
+   "sexo": "M",
+   "conjuges": [
+    "justina"
+   ],
+   "duvidas": [
+    "Se a família veio da Itália, qual comune? Bergamo também é nome de cidade."
+   ],
+   "pai": "angelo",
+   "ligacao_pai": {
+    "nivel": "provavel",
+    "porque": "A família conta, e o perfil L5PD-B8X do FamilySearch lista João Angelo entre os 11 filhos de Angelo Bergamo e Catharina Pianca.",
+    "falta": "Casamento de João Angelo com Justina ou o nascimento civil de [vivo].",
+    "contra": "É árvore de terceiros, não papel. A idade de Catarina (c. 43 anos) em 1915 é alta, mas possível.",
+    "docs": [
+     "fs-familia"
+    ]
+   },
+   "mae": "catarina",
+   "ligacao_mae": {
+    "nivel": "provavel",
+    "porque": "A família conta, e o perfil L5PD-B8X do FamilySearch lista João Angelo entre os 11 filhos de Angelo Bergamo e Catharina Pianca.",
+    "falta": "Mesmos papéis.",
+    "contra": "É árvore de terceiros, não papel. A idade de Catarina (c. 43 anos) em 1915 é alta, mas possível.",
+    "docs": [
+     "fs-familia"
+    ]
+   },
+   "nasc": {
+    "ano": 1915,
+    "texto": "Nasce em Araras, São Paulo (perfil L5PD-B8X, não conferido por mim).",
+    "lugar": "araras"
+   },
+   "morte": {
+    "ano": 2009,
+    "texto": "Morre em Irapuã, São Paulo (perfil L5PD-B8X, não conferido por mim).",
+    "lugar": "irapua"
+   },
+   "fatos": [
+    {
+     "ano": 1937,
+     "texto": "Casa com Justina da Glória Martins em Irapuã (perfil, não conferido por mim).",
+     "lugar": "irapua"
+    }
+   ]
+  },
+  {
+   "id": "justina",
+   "nome": "Justina da Glória Martins",
+   "sexo": "F",
+   "conjuges": [
+    "joao-angelo"
+   ],
+   "duvidas": [
+    "Pai não confirmado pela família. Um perfil indica José Joaquim Martins (pista).",
+    "A mãe Guilhermina teria nascido em 1875, ou seja, 45 anos na data do nascimento de Justina (1920). Possível, mas confira."
+   ],
+   "mae": "guilhermina",
+   "ligacao_mae": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda.",
+    "falta": "Casamento ou óbito de Justina, ou o nascimento civil de [vivo]."
+   },
+   "nasc": {
+    "ano": 1920,
+    "texto": "Nasce em Dobrada, São Paulo (perfil L5PF-26F, não conferido por mim).",
+    "lugar": "dobrada"
+   },
+   "morte": {
+    "ano": 2015,
+    "texto": "Morre em Irapuã, São Paulo (perfil L5PF-26F, não conferido por mim).",
+    "lugar": "irapua"
+   },
+   "pai": "jose-joaquim",
+   "ligacao_pai": {
+    "nivel": "pista",
+    "porque": "Aparece em perfil de árvore de terceiros no FamilySearch. Nenhum papel lido.",
+    "falta": "Casamento ou nascimento de Justina, ou o óbito dela, que cita o pai."
+   }
+  },
+  {
+   "id": "joao-nadotti",
+   "nome": "João Nadotti",
+   "sexo": "M",
+   "conjuges": [
+    "carolina"
+   ],
+   "fatos": [
+    {
+     "texto": "Silvio conta que a família Nadotti vem de Cividate al Piano, na Lombardia.",
+     "lugar": "cividate"
+    }
+   ],
+   "duvidas": [
+    "Candidato, não provado: Giovanni Nadotti (1892-1953), de Cividate al Piano e morto em São José do Rio Preto, em árvore de terceiros. Sem casamento com Carolina nem filhos que liguem as duas pessoas."
+   ]
+  },
+  {
+   "id": "carolina",
+   "nome": "Carolina Romagnoli",
+   "sexo": "F",
+   "conjuges": [
+    "joao-nadotti"
+   ],
+   "pai": "pietro",
+   "ligacao_pai": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda.",
+    "falta": "Casamento de Carolina com João Nadotti."
+   },
+   "mae": "genebra",
+   "ligacao_mae": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda.",
+    "falta": "Mesmo casamento."
+   }
+  },
+  {
+   "id": "angelo",
+   "nome": "Angelo Bergamo",
+   "sexo": "M",
+   "conjuges": [
+    "catarina"
+   ],
+   "pai": "antonio-bergamo",
+   "ligacao_pai": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda. Informado por Silvio em 27/12/2026.",
+    "falta": "Casamento ou óbito de Angelo."
+   },
+   "mae": "rosa-froziol",
+   "ligacao_mae": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda. Informado por Silvio em 27/12/2026.",
+    "falta": "Mesmos papéis."
+   },
+   "nasc": {
+    "ano": 1865,
+    "texto": "Nasce em Losson, Meolo, no Vêneto. Segundo perfil da árvore colaborativa do FamilySearch (captura enviada por Silvio).",
+    "lugar": "losson",
+    "docs": [
+     "fs-angelo"
+    ]
+   },
+   "morte": {
+    "ano": 1953,
+    "texto": "Morre em Andradina, São Paulo. Segundo perfil da árvore colaborativa do FamilySearch (captura enviada por Silvio).",
+    "lugar": "andradina",
+    "docs": [
+     "fs-angelo"
+    ]
+   },
+   "fatos": [
+    {
+     "ano": 1891,
+     "texto": "Casa com Catharina Pianca em Campinas. Segundo perfil da árvore colaborativa do FamilySearch (captura enviada por Silvio).",
+     "lugar": "campinas",
+     "docs": [
+      "fs-familia"
+     ]
+    }
+   ],
+   "duvidas": [
+    "Perfil K4R2-ZWL lista 11 filhos. O Angelo Bergamo que chegou em 1897 com a esposa Santa é outro homem: ele já era casado com Catarina desde 1891."
+   ]
+  },
+  {
+   "id": "catarina",
+   "nome": "Catarina Pianca",
+   "sexo": "F",
+   "conjuges": [
+    "angelo"
+   ],
+   "outros_nomes": [
+    "Catarina Pianza (leitura da captura)",
+    "Caterina Pianca"
+   ],
+   "fatos": [
+    {
+     "ano": 1891,
+     "texto": "Casa com Angelo Bergamo em Campinas. Segundo perfil da árvore colaborativa do FamilySearch (captura enviada por Silvio).",
+     "lugar": "campinas",
+     "docs": [
+      "fs-familia"
+     ]
+    }
+   ],
+   "duvidas": [
+    "CONFLITO: a família disse Pietro Pianca e Magdalena. O perfil K4L8-168 (FamilySearch) dá Angelo Pianca e Maddalena Florian. Nenhum papel decide. Não trocar os pais sem ler o batismo."
+   ],
+   "pai": "pietro-pianca",
+   "ligacao_pai": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda. Informado por Silvio em 27/12/2026.",
+    "falta": "Batismo ou casamento de Catarina, ou o casamento com Angelo Bergamo.",
+    "contra": "O perfil do FamilySearch indica outro pai, Angelo Pianca."
+   },
+   "mae": "magdalena",
+   "ligacao_mae": {
+    "nivel": "familia",
+    "porque": "Só a árvore montada pela família. Nenhum papel lido ainda. Informado por Silvio em 27/12/2026.",
+    "falta": "Mesmos papéis.",
+    "contra": "O perfil do FamilySearch indica outra mãe, Maddalena Florian."
+   },
+   "nasc": {
+    "ano": 1872,
+    "texto": "Nasce em Losson della Battaglia, Meolo. Segundo perfil da árvore colaborativa do FamilySearch (captura enviada por Silvio).",
+    "lugar": "losson",
+    "docs": [
+     "fs-catharina"
+    ]
+   }
+  },
+  {
+   "id": "guilhermina",
+   "nome": "Guilhermina",
+   "sexo": "F",
+   "duvidas": [
+    "Perfil indica nascimento em Macedo de Cavaleiros, Bragança, Portugal, c. 1875. Não confirmado."
+   ],
+   "outros_nomes": [
+    "Guilhermina da Conceição Costa (perfil FamilySearch LYFX-ZYH)"
+   ],
+   "pai": "antonio-anibal",
+   "mae": "barbara-santos",
+   "ligacao_pai": {
+    "nivel": "pista",
+    "porque": "Aparece em perfil de árvore de terceiros no FamilySearch. Nenhum papel lido.",
+    "falta": "Batismo ou casamento do filho(a)."
+   },
+   "ligacao_mae": {
+    "nivel": "pista",
+    "porque": "Aparece em perfil de árvore de terceiros no FamilySearch. Nenhum papel lido.",
+    "falta": "Mesmo papel."
+   }
+  },
+  {
+   "id": "juan-antonio",
+   "nome": "Juan Antonio Alcaraz Ramos",
+   "sexo": "M",
+   "conjuges": [
+    "isabel"
+   ],
+   "pai": "juan-alcaraz",
+   "ligacao_pai": {
+    "nivel": "provavel",
+    "porque": "A certidão de Juan lista os avós paternos dele como Juan Alcaraz e Rosa Ramos. Ramos bate com o segundo sobrenome de Juan Antonio.",
+    "contra": "Cópia rasgada: Juan Alcaraz se lê, Rosa Ramos quase não.",
+    "falta": "Batismo ou casamento de Juan Antonio em Lorca.",
+    "docs": [
+     "lorca-1900"
+    ]
+   },
+   "mae": "rosa",
+   "ligacao_mae": {
+    "nivel": "provavel",
+    "porque": "A certidão de Juan lista os avós paternos dele como Juan Alcaraz e Rosa Ramos. Ramos bate com o segundo sobrenome de Juan Antonio.",
+    "contra": "Cópia rasgada: Juan Alcaraz se lê, Rosa Ramos quase não.",
+    "falta": "Mesmos papéis.",
+    "docs": [
+     "lorca-1900"
+    ]
+   }
+  },
+  {
+   "id": "isabel",
+   "nome": "Isabel Jordán Montero",
+   "sexo": "F",
+   "conjuges": [
+    "juan-antonio"
+   ],
+   "pai": "antonio",
+   "ligacao_pai": {
+    "nivel": "provavel",
+    "porque": "A certidão de Juan lista os avós maternos dele como Antonio (?) Jordán e Josefa Montero. Jordán e Montero batem com os sobrenomes de Isabel.",
+    "contra": "Cópia rasgada: o prenome do avô não se lê.",
+    "falta": "Batismo ou casamento de Isabel em Lorca.",
+    "docs": [
+     "lorca-1900"
+    ]
+   },
+   "mae": "josefa-montero",
+   "ligacao_mae": {
+    "nivel": "provavel",
+    "porque": "A certidão de Juan lista os avós maternos dele como Antonio (?) Jordán e Josefa Montero. Jordán e Montero batem com os sobrenomes de Isabel.",
+    "contra": "Cópia rasgada: o prenome do avô não se lê.",
+    "falta": "Mesmos papéis.",
+    "docs": [
+     "lorca-1900"
+    ]
+   }
+  },
+  {
+   "id": "antonio-bergamo",
+   "nome": "Antonio Bergamo",
+   "sexo": "M",
+   "conjuges": [
+    "rosa-froziol"
+   ],
+   "pai": "michele-bergamo",
+   "mae": "maria-fontana",
+   "ligacao_pai": {
+    "nivel": "pista",
+    "porque": "Aparece em perfil de árvore de terceiros no FamilySearch. Nenhum papel lido.",
+    "falta": "Batismo ou casamento do filho(a)."
+   },
+   "ligacao_mae": {
+    "nivel": "pista",
+    "porque": "Aparece em perfil de árvore de terceiros no FamilySearch. Nenhum papel lido.",
+    "falta": "Mesmo papel."
+   }
+  },
+  {
+   "id": "rosa-froziol",
+   "nome": "Rosa Froziol",
+   "sexo": "F",
+   "conjuges": [
+    "antonio-bergamo"
+   ],
+   "outros_nomes": [
+    "Rosa Trevisiol (perfis FamilySearch do marido e do filho)"
+   ],
+   "duvidas": [
+    "A família disse Froziol; os perfis dizem Trevisiol. Manter as duas grafias até ler o casamento de 1861 em Monastier di Treviso."
+   ],
+   "pai": "francesco-trevisiol",
+   "ligacao_pai": {
+    "nivel": "pista",
+    "porque": "Aparece em perfil de árvore de terceiros no FamilySearch. Nenhum papel lido.",
+    "falta": "Casamento de Rosa com Antonio (1861, Monastier di Treviso)."
+   }
+  },
+  {
+   "id": "pietro-pianca",
+   "nome": "Pietro Pianca",
+   "sexo": "M",
+   "conjuges": [
+    "magdalena"
+   ]
+  },
+  {
+   "id": "magdalena",
+   "nome": "Magdalena",
+   "sexo": "F",
+   "conjuges": [
+    "pietro-pianca"
+   ]
+  },
+  {
+   "id": "pietro",
+   "nome": "Pietro Antonio Romagnoli",
+   "sexo": "M",
+   "conjuges": [
+    "genebra"
+   ]
+  },
+  {
+   "id": "genebra",
+   "nome": "Genebra Leonardi",
+   "sexo": "F",
+   "conjuges": [
+    "pietro"
+   ]
+  },
+  {
+   "id": "juan-alcaraz",
+   "nome": "Juan Alcaraz",
+   "sexo": "M",
+   "conjuges": [
+    "rosa"
+   ]
+  },
+  {
+   "id": "rosa",
+   "nome": "Rosa Ramos",
+   "sexo": "F",
+   "conjuges": [
+    "juan-alcaraz"
+   ]
+  },
+  {
+   "id": "antonio",
+   "nome": "Antonio Jordán",
+   "sexo": "M",
+   "conjuges": [
+    "josefa-montero"
+   ]
+  },
+  {
+   "id": "josefa-montero",
+   "nome": "Josefa Montero",
+   "sexo": "F",
+   "conjuges": [
+    "antonio"
+   ]
+  },
+  {
+   "id": "jose-joaquim",
+   "nome": "José Joaquim Martins (?)",
+   "sexo": "M",
+   "conjuges": [
+    "guilhermina"
+   ],
+   "duvidas": [
+    "Perfil GK2B-QWC, de Lamalonga, Macedo de Cavaleiros. Pais indicados no perfil (José da Salvação e Maria Roza) não foram incluídos, por estarem acima de uma pista."
+   ]
+  },
+  {
+   "id": "antonio-anibal",
+   "nome": "António Aníbal (?)",
+   "sexo": "M",
+   "conjuges": [
+    "barbara-santos"
+   ]
+  },
+  {
+   "id": "barbara-santos",
+   "nome": "Bárbara dos Santos (?)",
+   "sexo": "F",
+   "conjuges": [
+    "antonio-anibal"
+   ]
+  },
+  {
+   "id": "michele-bergamo",
+   "nome": "Michele Bergamo (?)",
+   "sexo": "M",
+   "conjuges": [
+    "maria-fontana"
+   ]
+  },
+  {
+   "id": "maria-fontana",
+   "nome": "Maria Fontana (?)",
+   "sexo": "F",
+   "conjuges": [
+    "michele-bergamo"
+   ]
+  },
+  {
+   "id": "francesco-trevisiol",
+   "nome": "Francesco Trevisiol (?)",
+   "sexo": "M"
+  }
+ ],
+ "lugares": [
+  {
+   "id": "andradina",
+   "nome": "Andradina",
+   "lat": -20.8956,
+   "lon": -51.3797,
+   "nota": "São Paulo (aproximado)"
+  },
+  {
+   "id": "campinas",
+   "nome": "Campinas",
+   "lat": -22.9056,
+   "lon": -47.0608,
+   "nota": "São Paulo"
+  },
+  {
+   "id": "araras",
+   "nome": "Araras",
+   "lat": -22.3572,
+   "lon": -47.3842,
+   "nota": "São Paulo"
+  },
+  {
+   "id": "irapua",
+   "nome": "Irapuã",
+   "lat": -21.2692,
+   "lon": -49.2058,
+   "nota": "São Paulo (aproximado)"
+  },
+  {
+   "id": "dobrada",
+   "nome": "Dobrada",
+   "lat": -21.5167,
+   "lon": -48.3944,
+   "nota": "São Paulo (aproximado)"
+  },
+  {
+   "id": "cividate",
+   "nome": "Cividate al Piano",
+   "lat": 45.56,
+   "lon": 9.82,
+   "nota": "Bergamo, Lombardia (posição aproximada)"
+  },
+  {
+   "id": "losson",
+   "nome": "Losson della Battaglia",
+   "lat": 45.6,
+   "lon": 12.44,
+   "nota": "Meolo, Vêneto (posição aproximada)"
+  },
+  {
+   "id": "lorca",
+   "nome": "Lorca",
+   "lat": 37.6712,
+   "lon": -1.7017,
+   "nota": "Região de Murcia, Espanha"
+  }
+ ],
+ "documentos": [
+  {
+   "id": "fs-familia",
+   "titulo": "FamilySearch: Angelo Bergamo, Catharina Pianca e 11 filhos (captura)",
+   "ano": 2026,
+   "onde": "Perfis K4R2-ZWL e K4L8-168, árvore colaborativa do FamilySearch",
+   "lido": "só índice",
+   "imagem": "evidencias/2026_perfil-familysearch_angelo-catharina-filhos.jpg",
+   "credito": "Captura enviada por Silvio, 27/12/2026",
+   "pessoas": [
+    "angelo",
+    "catarina",
+    "joao-angelo"
+   ],
+   "explicacao": "Árvore feita por usuários, não é registro original. Lista o casamento em Campinas, 8/8/1891, e os filhos, entre eles João Angelo (1915-2009)."
+  },
+  {
+   "id": "fs-angelo",
+   "titulo": "FamilySearch: Angelo Bergamo, nascimento e óbito (captura)",
+   "ano": 2026,
+   "onde": "Perfil K4R2-ZWL",
+   "lido": "só índice",
+   "imagem": "evidencias/2026_perfil-familysearch_angelo-bergamo.jpg",
+   "credito": "Captura enviada por Silvio, 27/12/2026",
+   "pessoas": [
+    "angelo"
+   ],
+   "explicacao": "Nascimento em Losson, Meolo, 13/6/1865. Óbito em Andradina, 29/10/1953. Dados de árvore de terceiros."
+  },
+  {
+   "id": "fs-catharina",
+   "titulo": "FamilySearch: Catharina Pianca, nascimento (captura)",
+   "ano": 2026,
+   "onde": "Perfil K4L8-168",
+   "lido": "só índice",
+   "imagem": "evidencias/2026_perfil-familysearch_catharina-pianca.jpg",
+   "credito": "Captura enviada por Silvio, 27/12/2026",
+   "pessoas": [
+    "catarina"
+   ],
+   "explicacao": "Nascimento em Losson della Battaglia, Meolo, 31/1/1872. Dados de árvore de terceiros; a filiação do perfil diverge da contada pela família."
+  },
+  {
+   "id": "lorca-1900",
+   "titulo": "Certidão de nascimento de Juan Alcaraz Jordán, Lorca",
+   "ano": 1910,
+   "onde": "Registro Civil de Lorca, Nascimentos, livro 191, folio 51 (leitura da cópia)",
+   "lido": "imagem",
+   "imagem": "evidencias/1900_certidao-nascimento_juan-alcaraz-jordan.jpg",
+   "credito": "Acervo da família",
+   "pessoas": [
+    "juan",
+    "juan-antonio",
+    "isabel",
+    "juan-alcaraz",
+    "rosa",
+    "antonio",
+    "josefa-montero"
+   ],
+   "transcricao": "Certifico: que en el libro ciento noventa y uno de la Sección de Nacimientos del Registro Civil de mi cargo, al folio cincuenta y uno aparece inscripto el de Juan Alcaraz Jordán, hijo legítimo de Juan Antonio Alcaraz Ramos y de Isabel Jordán Montero, que nació a las nueve de la mañana del día trece de Junio de mil novecientos [ano cortado]. Que es nieto por línea paterna de Juan Alcaraz y de Rosa Ramos [trecho rasgado]. Y por la materna de [prenome ilegível] Jordán y de Josefa Montero. Lo relacionado más por extenso consta de su original a que me refiero. Y a efectos de emigración expido la presente que firmo y sello en Lorca a [dia] de Septiembre de mil novecientos diez.",
+   "explicacao": "Certidão passada pelo juiz municipal Cristóbal Paredes y Navarro, em setembro de 1910, a pedido de quem ia emigrar. Diz quem eram os pais e os quatro avós de Juan. Não diz que ele embarcou."
+  }
+ ],
+ "livro": [],
+ "descartados": [
+  {
+   "nome": "Pietro Pianca, matrícula de imigração de 1914 (esposa Victoria)",
+   "motivo": "Nasceu depois de Catharina (1872), então não pode ser o pai dela."
+  },
+  {
+   "nome": "Angelo Bergamo, matrícula de 1897 (esposa Santa)",
+   "motivo": "Nosso Angelo se casou com Catharina em 1891. Homônimo."
+  },
+  {
+   "nome": "Grupo de Luca Nadotti, vapor Domenico Balduino, 1897",
+   "motivo": "Nenhum elo com João Nadotti. A idade do Luca da lista de leva (11) não bate com a da matrícula (14)."
+  }
+ ]
+}

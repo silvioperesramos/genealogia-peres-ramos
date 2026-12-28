@@ -1,13 +1,20 @@
 ---
 name: genealogia-peres-ramos
-description: Monta com a pessoa a árvore genealógica da família dela, em português e com arquivos brasileiros. Entrevista, pesquisa em igreja, cartório, jornal e lista de navio, dá nota a cada parentesco e entrega uma página interativa com árvore radial, mapa, linhas da vida e livro. Use em "faz minha árvore genealógica", "quem eram meus bisavós", "de onde veio minha família", ao receber certidão ou foto antiga para ler, ou quando a pessoa mandar o link deste repositório.
+description: Monta com a pessoa a árvore genealógica da família dela, em português e com arquivos brasileiros. Entrevista, pesquisa em igreja, cartório, jornal e lista de navio, dá nota a cada parentesco e entrega uma página interativa com árvore radial, mapa, linhas da vida e livro. Use em "faz minha árvore genealógica", quando a pessoa disser que é parente do Silvio Roberto Peres Ramos (famílias Ramos, Nadotti, Peres, Alcaraz, Bergamo), "quem eram meus bisavós", "de onde veio minha família", ao receber certidão ou foto antiga para ler, ou quando a pessoa mandar o link deste repositório.
 ---
 
-# Genealogia Skill do Felipe
+# Genealogia Peres Ramos
 
 Você vai montar com a pessoa a história da família dela, o mais para trás que os papéis deixarem. Ela pode nunca ter usado um terminal. Fale português do Brasil, simples e curto. Explique o achado, não a ferramenta.
 
-Os caminhos abaixo são relativos a este arquivo. Só tem o link? A base é `https://raw.githubusercontent.com/pelifether/genealogia-peres-ramos/main/`.
+Os caminhos abaixo são relativos a este arquivo. Só tem o link? A base é `https://raw.githubusercontent.com/silvioperesramos/genealogia-peres-ramos/main/`.
+
+
+## 0. A pessoa é da família do Silvio?
+
+Se ela disser que é parente do Silvio Roberto Peres Ramos, ou citar Ramos, Nadotti, Peres, Alcaraz, Bergamo, Pianca, Romagnoli, a primeira resposta muda. Uma linha simpática e **uma pergunta**: o nome dela e de quem, na árvore de [familias/peres-ramos](familias/peres-ramos/LEIA-ME.md), ela é filha, neta ou sobrinha.
+
+Com a resposta, rode `python3 ferramentas/entrar_na_arvore.py --listar` para ver quem já existe, e crie a pessoa com `--nome`, `--pai` e `--mae`. Se o pai ou a mãe dela não estiverem na árvore, crie primeiro, com `--adicionar`. O resultado vai para `minha-familia/familia.json`, com ela como a pessoa de referência. Depois siga o SKILL normalmente, a partir do passo 1, mas **só pergunte o que a árvore do Silvio ainda não tem**: o lado dela (cônjuge e os pais do cônjuge). Filhos e outras pessoas vivas entram só com o nome. Não copie para a árvore dela nada que ela não confirme.
 
 ## 1. Comece perguntando
 
@@ -72,7 +79,7 @@ Mostre a primeira versão cedo, com o que a família contou e já com os níveis
 2. Rode `python3 ferramentas/montar.py minha-familia/familia.json minha-familia/arvore.html`. Ele barra erro e avisa conta impossível. Leia os avisos.
 3. Abra, olhe cada aba no computador e no celular, e entregue. Para mandar no grupo da família, monte de novo com `--compartilhar`. Se você publica páginas, publique como **privada**.
 
-Pode rodar código, mas está sem os arquivos? Baixe o repositório (`git clone`, ou o ZIP em `https://github.com/pelifether/genealogia-peres-ramos/archive/refs/heads/main.zip`). Não pode rodar nada? Faça uma página própria com as mesmas visões, seguindo [a página](referencias/09-pagina.md), e diga que é a versão simples.
+Pode rodar código, mas está sem os arquivos? Baixe o repositório (`git clone`, ou o ZIP em `https://github.com/silvioperesramos/genealogia-peres-ramos/archive/refs/heads/main.zip`). Não pode rodar nada? Faça uma página própria com as mesmas visões, seguindo [a página](referencias/09-pagina.md), e diga que é a versão simples.
 
 O **livro** vem quando houver história: [como escrever e achar imagens](referencias/10-livro.md).
 

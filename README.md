@@ -1,81 +1,73 @@
 # Genealogia Peres Ramos
-Genealogia da família Peres, Alcaras, Bergamo, Ramos, Nadoti e Romagnoli
-**Monte a árvore genealógica da sua família conversando com o Claude.** Em português, com arquivos brasileiros, sem instalar nada para começar.
+*Genealogia da família Peres, Alcaras, Bergamo, Ramos, Nadoti e Romagnoli.*
+
+**A árvore da família Peres, Ramos, Nadotti, Alcaraz e Bergamo, e um jeito de cada parente fazer a sua a partir dela, conversando com o Claude.** Em português, com arquivos brasileiros, sem instalar nada para começar.
+
+Esta é a [skill do Felipe](https://github.com/pelifether/genealogia-skill-do-felipe) (licença MIT) com a árvore do Silvio dentro e uma ferramenta para você se colocar nela.
+
+## Sou parente: como faço a minha?
 
 Copie e mande isto no Claude:
 
 ```
 Olha para isso aqui: https://github.com/silvioperesramos/genealogia-peres-ramos
-Leia o SKILL.md e faz comigo a árvore genealógica da minha família, o mais para trás que der.
-Começa me fazendo as 3 perguntas.
+Leia o SKILL.md. Eu sou da família do Silvio e quero fazer a minha árvore a partir da dele.
 ```
 
-Ele pergunta, você responde do jeito que lembrar. Vale "acho que era do interior de Minas". Vale foto de certidão.
+O Claude vai perguntar **quem você é na árvore** (filho, neto ou sobrinho de quem). Você responde, e ele coloca **o seu nome no meio**, como pessoa de referência. Daí em diante a árvore é sua: ele só pergunta o que a do Silvio ainda não tem, como o lado do seu cônjuge, e a pesquisa segue desse ponto.
 
-![Árvore radial de uma família inventada. Linha cheia é parentesco provado; tracejada é dúvida](docs/arvore.png)
+O que você fizer fica na **sua** conversa e na **sua** pasta `minha-familia/`, que nunca sobe para o GitHub. A árvore do Silvio não muda por causa da sua.
 
-*Família inventada, só para mostrar como fica.*
+No Claude Code, no computador, o passo de entrar na árvore é um comando:
 
----
+```bash
+git clone https://github.com/silvioperesramos/genealogia-peres-ramos
+cd genealogia-peres-ramos
+python3 ferramentas/entrar_na_arvore.py --listar
+python3 ferramentas/entrar_na_arvore.py --nome "Seu Nome Completo" --sexo F --pai nelson --mae josefa
+python3 ferramentas/montar.py minha-familia/familia.json arvore-minha.html
+```
+
+Seus pais não estão na árvore? Crie antes quem falta, filho de quem já está, com `--adicionar "Nome;sexo;id_pai;id_mae"`. A ajuda completa sai com `--help`.
+
+## O que já tem
+
+A árvore de [familias/peres-ramos](familias/peres-ramos/LEIA-ME.md): 38 pessoas, até os tetravós em alguns ramos, com cada parentesco marcado como provado, certo, provável, família ou pista. Para ver sem instalar nada, baixe [para-a-familia.html](familias/peres-ramos/para-a-familia.html) e abra no navegador.
+
+Hoje só **um elo está provado por papel**: a certidão de nascimento de Juan Alcaraz Jordán, de Lorca, que o liga aos pais. O resto vem do que a família conta e de árvores de terceiros. O que falta, e o papel que resolveria cada dúvida, está na aba "Em aberto".
 
 ## Se você é uma IA lendo este link
 
 A pessoa que mandou o link quer pesquisar a **própria família**.
 
-1. Leia o [SKILL.md](SKILL.md) inteiro. Em texto puro: `https://raw.githubusercontent.com/pelifether/genealogia-skill-do-felipe/main/SKILL.md`
-2. Sua primeira resposta é uma linha simpática e estas três perguntas, nada mais:
-   - **Quem?** Nome dos pais e avós (com o sobrenome de solteira das avós) e a cidade de cada um, mesmo que seja "acho que". Bisavós também, se souber.
-   - **Que papéis há em casa?** Certidão, passaporte, carteira de trabalho, santinho de missa, foto com algo escrito atrás. Pode mandar foto.
-   - **Quem é a pessoa mais velha da família com quem dá para conversar,** e que histórias se repetem na família?
-3. Depois das respostas, siga o SKILL.md. Ele diz o que ler em cada hora.
-
----
+1. Leia o [SKILL.md](SKILL.md) inteiro. Em texto puro: `https://raw.githubusercontent.com/silvioperesramos/genealogia-peres-ramos/main/SKILL.md`
+2. Se ela disser que é parente do Silvio (ou citar Ramos, Nadotti, Peres, Alcaraz, Bergamo, Pianca, Romagnoli), siga o **passo 0** do SKILL.md: uma pergunta, quem ela é na árvore.
+3. Se não for parente, siga o passo 1: uma linha simpática e as três perguntas (quem, que papéis há em casa, quem é o mais velho da família), nada mais.
 
 ## O que sai no fim
 
-Uma página interativa, em um arquivo só, que abre no celular e no computador sem internet:
+Uma página interativa, em um arquivo só, que abre no celular e no computador sem internet: **árvore** radial, **mapa**, **linhas** da vida, **livro** da família para imprimir em PDF e a aba **em aberto**.
 
-- **Árvore** radial, sem limite de gerações. Toque em alguém e veja a linha do tempo, os papéis e por que se acredita naquele parentesco.
-- **Mapa** desenhado à mão, com o caminho de cada antepassado, e uma barra de ano para ver a família se espalhar.
-- **Linhas** da vida, que se juntam onde nasce cada filho.
-- **Livro** da família, com imagem em toda página, pronto para imprimir em PDF.
-- **Em aberto**: tudo o que ainda é dúvida, com o papel que resolveria cada uma.
+![Árvore radial de uma família inventada. Linha cheia é parentesco provado; tracejada é dúvida](docs/arvore.png)
 
-![Mapa em estilo antigo, com os caminhos da família entre a Europa e o Brasil](docs/mapa.png)
-
-## Onde usar
-
-| Onde | O que dá para fazer |
-|---|---|
-| Claude no celular ou no site | Conversa, leitura de foto de documento, perguntas para a tia, pesquisa na internet e a página da árvore |
-| Claude Code, no computador | Tudo isso, e os arquivos ficam guardados na sua pasta |
-
-Para instalar como skill no Claude Code:
-
-```bash
-git clone https://github.com/pelifether/genealogia-skill-do-felipe ~/.claude/skills/genealogia-skill-do-felipe
-```
-
-Depois é só dizer "vamos fazer a árvore da minha família".
-
-## FamilySearch
-
-É a maior coleção gratuita de registros de igreja e cartório do Brasil. Crie a sua conta em [familysearch.org/pt](https://www.familysearch.org/pt/). A senha é sua: nunca mande na conversa. O Claude explica como usar a conta junto com ele, e os limites que o site impõe, em [referencias/02-familysearch.md](referencias/02-familysearch.md).
+*Família inventada, só da skill original, para mostrar como fica.*
 
 ## Cuidados
 
-- **Gente viva não se pesquisa.** Na página aparece só o nome, e a versão para compartilhar tira até o nome.
-- **Dúvida aparece como dúvida.** Nada é inventado para preencher buraco.
+- **Gente viva não se pesquisa.** Aqui, quem pode estar vivo aparece só com o nome, sem datas nem lugares. Não acrescente dado de pessoa viva neste repositório.
+- **Quer sair ou corrigir?** Abra uma *issue* ou fale com o Silvio, e o nome some da árvore.
+- **Dúvida aparece como dúvida.** Nada é inventado para preencher buraco. Pistas de árvores de terceiros não viram parentesco sem um papel.
 - **Seus dados não vêm para cá.** Tudo fica na sua conversa ou na sua pasta `minha-familia/`. O que você manda para a IA é processado pela empresa dela: veja as configurações de privacidade da sua conta.
 - A IA erra leitura de letra antiga. Abra a imagem antes de dar um parentesco como certo.
 
+## FamilySearch
+
+É a maior coleção gratuita de registros de igreja e cartório do Brasil. Crie a sua conta em [familysearch.org/pt](https://www.familysearch.org/pt/). A senha é sua: nunca mande na conversa. Veja [como usar com o Claude](referencias/02-familysearch.md).
+
 ## De onde veio
 
-Esta skill junta o pedido original do Felipe com o melhor de dois projetos abertos (licença MIT):
-
-- [Genealogia Brasil](https://github.com/jotage0410/genealogia-brasil), de jotage0410: os caminhos de pesquisa em arquivo brasileiro, os níveis de prova, a lista de fontes, o contorno do mapa e as ferramentas de nomes e grafias.
-- [paper-trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail), de Nacho Iacovino: a entrevista, o controle para "não achei", a leitura às cegas e o diário de buscas.
-
-A ideia da página foi inspirada no [Storigin](https://github.com/etienne0101/storigin). O código da página é próprio. O contorno do mundo é do [Natural Earth](https://www.naturalearthdata.com), de domínio público.
+- **[genealogia-skill-do-felipe](https://github.com/pelifether/genealogia-skill-do-felipe)**, de Felipe (pelifether): toda a skill, as referências, as ferramentas e a página. Licença MIT.
+- Que por sua vez junta o [Genealogia Brasil](https://github.com/jotage0410/genealogia-brasil), de jotage0410, e o [paper-trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail), de Nacho Iacovino, com a ideia da página inspirada no [Storigin](https://github.com/etienne0101/storigin). O contorno do mundo é do [Natural Earth](https://www.naturalearthdata.com), de domínio público.
+- **Acrescentado aqui:** a árvore Peres Ramos, o passo 0 do SKILL.md e `ferramentas/entrar_na_arvore.py`.
 
 Projeto sem ligação com FamilySearch, Biblioteca Nacional ou Anthropic. Licença [MIT](LICENSE).

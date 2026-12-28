@@ -1,0 +1,952 @@
+{
+ "titulo": "Família Montalume Araçari",
+ "raiz": "marina",
+ "capa": {
+  "titulo": "Os Montalume e os Araçari",
+  "subtitulo": "Uma família inventada, para mostrar como fica a sua"
+ },
+ "pessoas": [
+  {
+   "id": "marina",
+   "nome": "Marina Araçari Montalume",
+   "sexo": "F",
+   "vivo": true,
+   "pai": "paulo",
+   "mae": "helena",
+   "ligacao_pai": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   },
+   "ligacao_mae": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   }
+  },
+  {
+   "id": "paulo",
+   "nome": "Paulo Montalume",
+   "sexo": "M",
+   "vivo": true,
+   "pai": "antonio",
+   "mae": "yolanda",
+   "ligacao_pai": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   },
+   "ligacao_mae": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   },
+   "conjuges": [
+    "helena"
+   ]
+  },
+  {
+   "id": "helena",
+   "nome": "Helena Araçari",
+   "sexo": "F",
+   "vivo": true,
+   "pai": "geraldo",
+   "mae": "tereza",
+   "ligacao_pai": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   },
+   "ligacao_mae": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   },
+   "conjuges": [
+    "paulo"
+   ]
+  },
+  {
+   "id": "antonio",
+   "nome": "Antônio Montalume",
+   "sexo": "M",
+   "nasc": {
+    "ano": 1934,
+    "texto": "Nasce em Caxias do Sul.",
+    "lugar": "caxias"
+   },
+   "morte": {
+    "ano": 2009,
+    "texto": "Morre em Campinas.",
+    "lugar": "campinas"
+   },
+   "pai": "joao",
+   "mae": "assunta",
+   "conjuges": [
+    "yolanda"
+   ],
+   "resumo": "Marceneiro. Desceu a serra aos vinte anos com uma mala e um jogo de formões que tinha sido do pai.",
+   "fatos": [
+    {
+     "ano": 1954,
+     "texto": "Muda-se para Campinas e abre uma marcenaria.",
+     "lugar": "campinas"
+    },
+    {
+     "ano": 1959,
+     "texto": "Casa com Yolanda Pitomba.",
+     "lugar": "campinas",
+     "docs": [
+      "casamento-1959"
+     ]
+    }
+   ],
+   "ligacao_pai": {
+    "nivel": "provado",
+    "porque": "O registro do casamento, de 1959, diz o nome dos pais.",
+    "docs": [
+     "casamento-1959"
+    ]
+   },
+   "ligacao_mae": {
+    "nivel": "provado",
+    "porque": "O mesmo registro de casamento diz o nome da mãe.",
+    "docs": [
+     "casamento-1959"
+    ]
+   }
+  },
+  {
+   "id": "yolanda",
+   "nome": "Yolanda Pitomba",
+   "sexo": "F",
+   "nasc": {
+    "ano": 1938,
+    "texto": "Nasce em Ouro Preto.",
+    "lugar": "ouropreto"
+   },
+   "morte": {
+    "ano": 2015,
+    "texto": "Morre em Campinas.",
+    "lugar": "campinas"
+   },
+   "pai": "sebastiao",
+   "mae": "carmo",
+   "conjuges": [
+    "antonio"
+   ],
+   "fatos": [
+    {
+     "ano": 1957,
+     "texto": "Chega a Campinas para trabalhar numa fábrica de tecidos.",
+     "lugar": "campinas"
+    }
+   ],
+   "ligacao_pai": {
+    "nivel": "provado",
+    "porque": "O registro do casamento diz o nome do pai.",
+    "docs": [
+     "casamento-1959"
+    ]
+   },
+   "ligacao_mae": {
+    "nivel": "provavel",
+    "porque": "O casamento cita só \"Maria do Carmo\", sem sobrenome.",
+    "docs": [
+     "casamento-1959"
+    ],
+    "contra": "Há duas mulheres com esse nome casadas na mesma década na cidade.",
+    "falta": "A certidão de nascimento de Yolanda em inteiro teor, que traz os avós."
+   }
+  },
+  {
+   "id": "geraldo",
+   "nome": "Geraldo Araçari",
+   "sexo": "M",
+   "nasc": {
+    "ano": 1929,
+    "texto": "Nasce em Cachoeira.",
+    "lugar": "cachoeira"
+   },
+   "morte": {
+    "ano": 1998,
+    "texto": "Morre em São Paulo.",
+    "lugar": "saopaulo"
+   },
+   "pai": "firmino",
+   "mae": "rosa",
+   "conjuges": [
+    "tereza"
+   ],
+   "resumo": "Ferroviário e saxofonista de baile.",
+   "fatos": [
+    {
+     "ano": 1951,
+     "texto": "Viaja de Salvador para São Paulo.",
+     "lugar": "saopaulo"
+    },
+    {
+     "ano": 1960,
+     "texto": "Casa com Tereza Cambuí.",
+     "lugar": "sorocaba"
+    }
+   ],
+   "ligacao_pai": {
+    "nivel": "provado",
+    "porque": "O nascimento civil traz os pais e a avó paterna.",
+    "docs": [
+     "nascimento-1929"
+    ]
+   },
+   "ligacao_mae": {
+    "nivel": "provado",
+    "porque": "O nascimento civil traz o nome da mãe.",
+    "docs": [
+     "nascimento-1929"
+    ]
+   }
+  },
+  {
+   "id": "tereza",
+   "nome": "Tereza Cambuí",
+   "sexo": "F",
+   "nasc": {
+    "ano": 1936,
+    "texto": "Nasce em Sorocaba.",
+    "lugar": "sorocaba"
+   },
+   "morte": {
+    "ano": 2012,
+    "texto": "Morre em São Paulo.",
+    "lugar": "saopaulo"
+   },
+   "pai": "joaquim",
+   "mae": "benedita",
+   "conjuges": [
+    "geraldo"
+   ],
+   "fatos": [
+    {
+     "ano": 1961,
+     "texto": "Muda-se para São Paulo com o marido.",
+     "lugar": "saopaulo"
+    }
+   ],
+   "ligacao_pai": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   },
+   "ligacao_mae": {
+    "nivel": "certo",
+    "porque": "A família conviveu."
+   }
+  },
+  {
+   "id": "joao",
+   "nome": "João Montalume",
+   "sexo": "M",
+   "outros_nomes": [
+    "Giovanni Montalume",
+    "João Montelume"
+   ],
+   "nasc": {
+    "ano": 1898,
+    "texto": "Nasce em Belluno, no Vêneto, e é registrado como Giovanni.",
+    "lugar": "belluno"
+   },
+   "morte": {
+    "ano": 1971,
+    "texto": "Morre em Caxias do Sul.",
+    "lugar": "caxias"
+   },
+   "pai": "pietro",
+   "mae": "lucia",
+   "conjuges": [
+    "assunta"
+   ],
+   "resumo": "Atravessou o oceano no colo da mãe. Aprendeu o ofício na serraria da colônia.",
+   "fatos": [
+    {
+     "ano": 1899,
+     "texto": "Embarca com os pais em Gênova.",
+     "lugar": "genova",
+     "docs": [
+      "bordo-1899"
+     ]
+    },
+    {
+     "ano": 1899,
+     "texto": "Desembarca em Santos.",
+     "lugar": "santos",
+     "docs": [
+      "bordo-1899"
+     ]
+    },
+    {
+     "ano": 1900,
+     "texto": "A família recebe um lote na serra gaúcha.",
+     "lugar": "caxias"
+    },
+    {
+     "ano": 1925,
+     "texto": "Casa com Assunta Vilaserena.",
+     "lugar": "caxias"
+    }
+   ],
+   "ligacao_pai": {
+    "nivel": "provado",
+    "porque": "A lista de bordo traz o casal e o filho de um ano.",
+    "docs": [
+     "bordo-1899"
+    ]
+   },
+   "ligacao_mae": {
+    "nivel": "provado",
+    "porque": "A lista de bordo traz o casal e o filho de um ano.",
+    "docs": [
+     "bordo-1899"
+    ]
+   }
+  },
+  {
+   "id": "assunta",
+   "nome": "Assunta Vilaserena",
+   "sexo": "F",
+   "nasc": {
+    "ano": 1904,
+    "texto": "Nasce em Caxias do Sul.",
+    "lugar": "caxias"
+   },
+   "morte": {
+    "ano": 1980,
+    "texto": "Morre em Caxias do Sul.",
+    "lugar": "caxias"
+   },
+   "conjuges": [
+    "joao"
+   ],
+   "duvidas": [
+    "Quem eram os pais dela? O batismo cai num ano em que falta o livro da paróquia."
+   ]
+  },
+  {
+   "id": "sebastiao",
+   "nome": "Sebastião Pitomba",
+   "sexo": "M",
+   "nasc": {
+    "ano": 1910,
+    "texto": "Nasce em Ouro Preto.",
+    "lugar": "ouropreto"
+   },
+   "morte": {
+    "ano": 1977,
+    "texto": "Morre em Ouro Preto.",
+    "lugar": "ouropreto"
+   },
+   "pai": "manuel",
+   "mae": "rita",
+   "conjuges": [
+    "carmo"
+   ],
+   "ligacao_pai": {
+    "nivel": "provavel",
+    "porque": "O óbito, visto só no índice, diz \"filho de Manuel Pitomba\".",
+    "contra": "O índice não traz o nome da mãe.",
+    "falta": "Abrir a imagem do óbito de 1977."
+   },
+   "ligacao_mae": {
+    "nivel": "familia",
+    "porque": "Uma sobrinha lembra da avó Rita, que fazia doce de figo.",
+    "falta": "O batismo de Sebastião, por volta de 1910."
+   }
+  },
+  {
+   "id": "carmo",
+   "nome": "Maria do Carmo",
+   "sexo": "F",
+   "nasc": {
+    "ano": 1915,
+    "texto": "Nasce por volta de 1915.",
+    "lugar": "ouropreto",
+    "aprox": true
+   },
+   "morte": {
+    "ano": 1990,
+    "texto": "Morre por volta de 1990.",
+    "lugar": "ouropreto",
+    "aprox": true
+   },
+   "conjuges": [
+    "sebastiao"
+   ]
+  },
+  {
+   "id": "firmino",
+   "nome": "Firmino Araçari",
+   "sexo": "M",
+   "nasc": {
+    "ano": 1895,
+    "texto": "Nasce em Cachoeira.",
+    "lugar": "cachoeira"
+   },
+   "morte": {
+    "ano": 1960,
+    "texto": "Morre em Cachoeira.",
+    "lugar": "cachoeira"
+   },
+   "mae": "damiana",
+   "conjuges": [
+    "rosa"
+   ],
+   "resumo": "Saveirista no Paraguaçu. O batismo cita só a mãe.",
+   "fatos": [
+    {
+     "ano": 1927,
+     "texto": "Casa com Rosa Jenipapeiro.",
+     "lugar": "cachoeira"
+    }
+   ],
+   "ligacao_mae": {
+    "nivel": "provado",
+    "porque": "O batismo chama Firmino de \"filho natural de Damiana\".",
+    "docs": [
+     "batismo-1895"
+    ]
+   },
+   "duvidas": [
+    "O nome do pai não aparece em nenhum papel. O espaço fica em branco até aparecer."
+   ]
+  },
+  {
+   "id": "rosa",
+   "nome": "Rosa Jenipapeiro",
+   "sexo": "F",
+   "nasc": {
+    "ano": 1901,
+    "texto": "Nasce em Cachoeira.",
+    "lugar": "cachoeira"
+   },
+   "morte": {
+    "ano": 1966,
+    "texto": "Morre em Salvador.",
+    "lugar": "salvador"
+   },
+   "conjuges": [
+    "firmino"
+   ]
+  },
+  {
+   "id": "joaquim",
+   "nome": "Joaquim Cambuí",
+   "sexo": "M",
+   "nasc": {
+    "ano": 1908,
+    "texto": "Nasce em Sorocaba.",
+    "lugar": "sorocaba"
+   },
+   "morte": {
+    "ano": 1970,
+    "texto": "Morre em Sorocaba.",
+    "lugar": "sorocaba"
+   },
+   "conjuges": [
+    "benedita"
+   ],
+   "resumo": "Tropeiro, e depois dono de armazém."
+  },
+  {
+   "id": "benedita",
+   "nome": "Benedita Taquaral",
+   "sexo": "F",
+   "nasc": {
+    "ano": 1912,
+    "texto": "Nasce em Sorocaba.",
+    "lugar": "sorocaba"
+   },
+   "morte": {
+    "ano": 1990,
+    "texto": "Morre em Sorocaba.",
+    "lugar": "sorocaba"
+   },
+   "conjuges": [
+    "joaquim"
+   ]
+  },
+  {
+   "id": "pietro",
+   "nome": "Pietro Montalume",
+   "sexo": "M",
+   "nasc": {
+    "ano": 1866,
+    "texto": "Nasce em Belluno.",
+    "lugar": "belluno"
+   },
+   "morte": {
+    "ano": 1931,
+    "texto": "Morre em Caxias do Sul.",
+    "lugar": "caxias"
+   },
+   "pai": "zuane",
+   "conjuges": [
+    "lucia"
+   ],
+   "fatos": [
+    {
+     "ano": 1899,
+     "texto": "Embarca em Gênova com a mulher e o filho.",
+     "lugar": "genova",
+     "docs": [
+      "bordo-1899"
+     ]
+    },
+    {
+     "ano": 1899,
+     "texto": "Desembarca em Santos.",
+     "lugar": "santos",
+     "docs": [
+      "bordo-1899"
+     ]
+    },
+    {
+     "ano": 1900,
+     "texto": "Começa a derrubar mato no lote da família.",
+     "lugar": "caxias"
+    }
+   ],
+   "ligacao_pai": {
+    "nivel": "familia",
+    "porque": "O nome Zuane passou de geração em geração na mesa de domingo.",
+    "falta": "O registro de nascimento de Pietro, em Belluno, 1866."
+   }
+  },
+  {
+   "id": "lucia",
+   "nome": "Lucia Fontalta",
+   "sexo": "F",
+   "nasc": {
+    "ano": 1870,
+    "texto": "Nasce em Belluno.",
+    "lugar": "belluno"
+   },
+   "morte": {
+    "ano": 1919,
+    "texto": "Morre em Caxias do Sul.",
+    "lugar": "caxias"
+   },
+   "conjuges": [
+    "pietro"
+   ],
+   "fatos": [
+    {
+     "ano": 1899,
+     "texto": "Embarca em Gênova.",
+     "lugar": "genova",
+     "docs": [
+      "bordo-1899"
+     ]
+    },
+    {
+     "ano": 1899,
+     "texto": "Desembarca em Santos.",
+     "lugar": "santos",
+     "docs": [
+      "bordo-1899"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manuel",
+   "nome": "Manuel Pitomba",
+   "sexo": "M",
+   "nasc": {
+    "ano": 1880,
+    "texto": "Nasce em Ouro Preto.",
+    "lugar": "ouropreto",
+    "aprox": true
+   },
+   "morte": {
+    "ano": 1942,
+    "texto": "Morre em Ouro Preto.",
+    "lugar": "ouropreto"
+   },
+   "pai": "custodio",
+   "conjuges": [
+    "rita"
+   ],
+   "ligacao_pai": {
+    "nivel": "provavel",
+    "porque": "Os dois assinam juntos a compra de uma casa, em 1901.",
+    "contra": "O papel não diz que são pai e filho.",
+    "falta": "O inventário de Custódio, que deve listar os filhos."
+   }
+  },
+  {
+   "id": "rita",
+   "nome": "Rita Sapucaieira",
+   "sexo": "F",
+   "nasc": {
+    "ano": 1885,
+    "texto": "Nasce por volta de 1885.",
+    "lugar": "ouropreto",
+    "aprox": true
+   },
+   "morte": {
+    "ano": 1950,
+    "texto": "Morre por volta de 1950.",
+    "lugar": "ouropreto",
+    "aprox": true
+   },
+   "conjuges": [
+    "manuel"
+   ]
+  },
+  {
+   "id": "damiana",
+   "nome": "Damiana Araçari",
+   "sexo": "F",
+   "nasc": {
+    "ano": 1872,
+    "texto": "Nasce em Cachoeira, depois da lei de 1871, de mãe escravizada.",
+    "lugar": "cachoeira"
+   },
+   "morte": {
+    "ano": 1941,
+    "texto": "Morre em Cachoeira.",
+    "lugar": "cachoeira"
+   },
+   "mae": "luzia",
+   "resumo": "Lavadeira e irmã da confraria. Comprou a casa em que criou o filho.",
+   "fatos": [
+    {
+     "ano": 1895,
+     "texto": "Batiza o filho Firmino.",
+     "lugar": "cachoeira",
+     "docs": [
+      "batismo-1895"
+     ]
+    }
+   ],
+   "ligacao_mae": {
+    "nivel": "provavel",
+    "porque": "O livro dos nascidos depois de 1871 tem uma Damiana, filha de Luzia, no mesmo ano e lugar.",
+    "contra": "O livro não traz sobrenome.",
+    "falta": "A lista de matrícula de 1872, no inventário do senhor."
+   }
+  },
+  {
+   "id": "luzia",
+   "nome": "Luzia",
+   "sexo": "F",
+   "nasc": {
+    "ano": 1850,
+    "texto": "Nasce por volta de 1850.",
+    "lugar": "cachoeira",
+    "aprox": true
+   },
+   "morte": {
+    "ano": 1900,
+    "texto": "Morre antes de 1900.",
+    "lugar": "cachoeira",
+    "aprox": true
+   },
+   "resumo": "Pessoa escravizada em um engenho do Recôncavo. O papel só guardou o primeiro nome."
+  },
+  {
+   "id": "zuane",
+   "nome": "Zuane Montalume",
+   "sexo": "M",
+   "nasc": {
+    "ano": 1835,
+    "texto": "Nasce por volta de 1835.",
+    "lugar": "belluno",
+    "aprox": true
+   },
+   "morte": {
+    "ano": 1895,
+    "texto": "Morre por volta de 1895.",
+    "lugar": "belluno",
+    "aprox": true
+   }
+  },
+  {
+   "id": "custodio",
+   "nome": "Custódio Pitomba",
+   "sexo": "M",
+   "nasc": {
+    "ano": 1850,
+    "texto": "Nasce em Braga.",
+    "lugar": "braga",
+    "aprox": true
+   },
+   "morte": {
+    "ano": 1912,
+    "texto": "Morre em Ouro Preto.",
+    "lugar": "ouropreto"
+   },
+   "pai": "bento",
+   "fatos": [
+    {
+     "ano": 1871,
+     "texto": "Chega a Ouro Preto.",
+     "lugar": "ouropreto"
+    }
+   ],
+   "ligacao_pai": {
+    "nivel": "pista",
+    "porque": "Há um Bento Pitomba na mesma freguesia de Braga, com idade para ser o pai.",
+    "contra": "O sobrenome era comum ali, e nenhum papel liga os dois.",
+    "falta": "O batismo de Custódio, em Braga."
+   }
+  },
+  {
+   "id": "bento",
+   "nome": "Bento Pitomba",
+   "sexo": "M",
+   "nasc": {
+    "ano": 1820,
+    "texto": "Nasce por volta de 1820.",
+    "lugar": "braga",
+    "aprox": true
+   },
+   "morte": {
+    "ano": 1880,
+    "texto": "Morre por volta de 1880.",
+    "lugar": "braga",
+    "aprox": true
+   }
+  },
+  {
+   "id": "olimpia",
+   "nome": "Olímpia Sapucaieira",
+   "sexo": "F",
+   "nasc": {
+    "ano": 1909,
+    "texto": "Nasce em Ouro Preto.",
+    "lugar": "ouropreto"
+   },
+   "morte": {
+    "ano": 1974,
+    "texto": "Morre em São Paulo.",
+    "lugar": "saopaulo"
+   },
+   "distante": "Cantora de rádio. Sobrinha de Rita Sapucaieira, e prima de primeiro grau de Sebastião Pitomba."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "belluno",
+   "nome": "Belluno",
+   "lat": 46.14,
+   "lon": 12.22
+  },
+  {
+   "id": "genova",
+   "nome": "Gênova",
+   "lat": 44.41,
+   "lon": 8.93
+  },
+  {
+   "id": "santos",
+   "nome": "Santos",
+   "lat": -23.96,
+   "lon": -46.33
+  },
+  {
+   "id": "caxias",
+   "nome": "Caxias do Sul",
+   "lat": -29.17,
+   "lon": -51.18
+  },
+  {
+   "id": "campinas",
+   "nome": "Campinas",
+   "lat": -22.91,
+   "lon": -47.06
+  },
+  {
+   "id": "ouropreto",
+   "nome": "Ouro Preto",
+   "lat": -20.39,
+   "lon": -43.5
+  },
+  {
+   "id": "cachoeira",
+   "nome": "Cachoeira",
+   "lat": -12.6,
+   "lon": -38.96
+  },
+  {
+   "id": "salvador",
+   "nome": "Salvador",
+   "lat": -12.97,
+   "lon": -38.5
+  },
+  {
+   "id": "sorocaba",
+   "nome": "Sorocaba",
+   "lat": -23.5,
+   "lon": -47.46
+  },
+  {
+   "id": "saopaulo",
+   "nome": "São Paulo",
+   "lat": -23.55,
+   "lon": -46.63
+  },
+  {
+   "id": "braga",
+   "nome": "Braga",
+   "lat": 41.55,
+   "lon": -8.42
+  }
+ ],
+ "documentos": [
+  {
+   "id": "bordo-1899",
+   "titulo": "Lista de bordo do vapor, 1899",
+   "ano": 1899,
+   "lido": "imagem",
+   "pessoas": [
+    "pietro",
+    "lucia",
+    "joao"
+   ],
+   "transcricao": "Montalume Pietro, 33, contadino\nFontalta Lucia, moglie, 29\nGiovanni, figlio, 1",
+   "explicacao": "Contadino é lavrador. A lista junta a família: marido, mulher e filho de um ano."
+  },
+  {
+   "id": "batismo-1895",
+   "titulo": "Batismo de Firmino, 1895",
+   "ano": 1895,
+   "lido": "imagem",
+   "pessoas": [
+    "firmino",
+    "damiana"
+   ],
+   "transcricao": "baptizei solemnemente a Firmino, de dous mezes, filho natural de Damiana Araçari, lavadeira",
+   "explicacao": "\"Filho natural\" quer dizer que os pais não eram casados. O padre não escreveu o nome do pai."
+  },
+  {
+   "id": "nascimento-1929",
+   "titulo": "Nascimento de Geraldo, 1929",
+   "ano": 1929,
+   "lido": "imagem",
+   "pessoas": [
+    "geraldo",
+    "firmino",
+    "rosa",
+    "damiana"
+   ],
+   "transcricao": "filho de Firmino Araçari, maritimo, e de Rosa Jenipapeiro; avó paterna Damiana Araçari",
+   "explicacao": "O registro civil de nascimento costuma trazer os avós. É o papel que mais rende."
+  },
+  {
+   "id": "casamento-1959",
+   "titulo": "Casamento de Antônio e Yolanda, 1959",
+   "ano": 1959,
+   "lido": "certidão em inteiro teor",
+   "pessoas": [
+    "antonio",
+    "yolanda",
+    "joao",
+    "assunta",
+    "sebastiao",
+    "carmo"
+   ],
+   "transcricao": "elle, filho de João Montalume e Assunta Vilaserena; ella, filha de Sebastião Pitomba e Maria do Carmo"
+  }
+ ],
+ "livro": [
+  {
+   "titulo": "Um menino de um ano no convés",
+   "texto": [
+    "Na lista de bordo de 1899 a família ocupa três linhas. Pietro, trinta e três anos, lavrador. Lucia, a mulher, vinte e nove. E Giovanni, um ano, que no Brasil viraria João.",
+    "Embarcaram em Gênova. Não sabemos o que levaram, nem por que decidiram ir. O papel só diz quem estava lá."
+   ],
+   "pessoas": [
+    "pietro",
+    "lucia"
+   ],
+   "lugares": [
+    "genova",
+    "santos",
+    "belluno"
+   ],
+   "fontes": [
+    "bordo-1899"
+   ]
+  },
+  {
+   "titulo": "O lote na serra",
+   "texto": [
+    "Em 1900 a família já estava em Caxias do Sul. O lote era mato em pé. A primeira colheita ainda ia demorar.",
+    "Lucia morreu ali em 1919. Pietro viveu mais doze anos e viu o filho casar com Assunta Vilaserena."
+   ],
+   "pessoas": [
+    "pietro"
+   ],
+   "lugares": [
+    "santos",
+    "caxias"
+   ],
+   "fontes": [
+    "Lembrança da família, sem papel ainda"
+   ]
+  },
+  {
+   "titulo": "Damiana, dona da casa",
+   "texto": [
+    "Damiana nasceu em Cachoeira em 1872. A mãe, Luzia, era escravizada. Pela lei do ano anterior, a filha já não podia ser.",
+    "Quando batizou o filho, em 1895, o padre escreveu a profissão dela: lavadeira. O nome do pai ele deixou de fora, e nós também deixamos."
+   ],
+   "pessoas": [
+    "damiana"
+   ],
+   "lugares": [
+    "cachoeira",
+    "salvador"
+   ],
+   "fontes": [
+    "batismo-1895"
+   ]
+  },
+  {
+   "titulo": "Geraldo pega o rumo do sul",
+   "texto": [
+    "O neto de Damiana saiu da Bahia em 1951. Tinha vinte e dois anos e um saxofone emprestado.",
+    "Em Sorocaba conheceu Tereza Cambuí. Casaram em 1960 e foram morar em São Paulo no ano seguinte."
+   ],
+   "pessoas": [
+    "geraldo"
+   ],
+   "lugares": [
+    "cachoeira",
+    "sorocaba",
+    "saopaulo"
+   ],
+   "fontes": [
+    "nascimento-1929"
+   ]
+  },
+  {
+   "titulo": "Duas pontas se encontram em Campinas",
+   "texto": [
+    "Antônio veio da serra gaúcha com os formões do pai. Yolanda veio de Ouro Preto para a tecelagem.",
+    "O casamento, em 1959, é o papel que amarra os dois lados: ali estão os quatro pais, escritos à mão pelo escrivão."
+   ],
+   "pessoas": [
+    "antonio",
+    "yolanda"
+   ],
+   "lugares": [
+    "caxias",
+    "ouropreto",
+    "campinas"
+   ],
+   "fontes": [
+    "casamento-1959"
+   ]
+  }
+ ],
+ "descartados": [
+  {
+   "nome": "Manoel Pitomba, de Mariana",
+   "motivo": "Mesmo nome, mas aparece solteiro em 1909, quando o nosso já era casado."
+  }
+ ]
+}
