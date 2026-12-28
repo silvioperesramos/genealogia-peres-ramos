@@ -102,7 +102,7 @@
       "id": "walter",
       "nome": "Walter Alcaras Peres",
       "sexo": "M",
-      "resumo": "Filho de Juan Alcaraz Jordán (João Alcaras Jordan) e Agostinha Peres, conforme relato familiar e perfil público LYVB-WTL. Nome, filiação, nascimento e óbito constam do perfil com duas referências a registros civis não examinadas. Casamento com Pessoa de dados reservados relatado pela família. A fotografia da lápide da mãe registra Agostina Perez Martinez (1906–1973); o perfil de Walter utiliza Agostinha Peres.",
+      "resumo": "Filho de Juan Alcaraz Jordán (João Alcaras Jordan) e Agostinha Peres, conforme relato familiar e perfil público LYVB-WTL. Nome, filiação, nascimento e óbito constam do perfil com duas referências a registros civis não examinadas. Casamento com Pessoa de dados reservados relatado pela família. A fotografia da lápide da mãe registra Agostina Perez Martinez (1906–1973); o perfil de Walter utiliza Agostinha Peres. Irmã Rosa Martinez Corrêa (28/01/1930–12/12/1998) confirmada pela família; filiação de Rosa não confirmada.",
       "nasc": {
         "texto": "Nasce em Valparaíso, SP, Brasil — 24/11/1937. Informação conforme a fonte registrada; confirmar em assento original.",
         "ano": 1937,
@@ -156,6 +156,9 @@
       },
       "conjuges": [
         "eunice"
+      ],
+      "irmaos_confirmados": [
+        "rosa-martinez-correa"
       ]
     },
     {
@@ -277,7 +280,7 @@
         "Agostinha Peres",
         "Agustina Pérez Martínez (variante de pesquisa)"
       ],
-      "resumo": "Nome completo e datas na lápide fornecida por Silvio. Identificada anteriormente como Agostinha Peres, mãe de Walter (LYVB-WTL), nascido em Valparaíso em 24/11/1937. Perfil GM9H-2NQ associado; certidão civil ainda pendente. A lápide também registra Rosa Martinez Corrêa (28/01/1930–12/12/1998), de parentesco não demonstrado. Naturalidade, nacionalidade, cidades de nascimento e falecimento e pais seguem desconhecidos. Duas homônimas exatas no Museu da Imigração não têm idade compatível; três candidatas anteriores são ainda menos prováveis pela divergência de sobrenome e nascimento.",
+      "resumo": "Nome completo e datas na lápide fornecida por Silvio. Identificada anteriormente como Agostinha Peres, mãe de Walter (LYVB-WTL), nascido em Valparaíso em 24/11/1937. Perfil GM9H-2NQ associado; certidão civil ainda pendente. A lápide também registra Rosa Martinez Corrêa (28/01/1930–12/12/1998), irmã de Walter confirmada pela família em 28/12/2026; a filiação de Rosa ainda não está comprovada. Naturalidade, nacionalidade, cidades de nascimento e falecimento e pais seguem desconhecidos. Duas homônimas exatas no Museu da Imigração não têm idade compatível; três candidatas anteriores são ainda menos prováveis pela divergência de sobrenome e nascimento.",
       "nasc": {
         "texto": "Nasce — 15/05/1906. Fonte memorial; confirmar em registro civil.",
         "ano": 1906,
@@ -297,8 +300,8 @@
         ]
       },
       "duvidas": [
-        "Quem eram os pais de Agostina Perez Martinez (Agostinha Peres, GM9H-2NQ)? Obter óbito de 09/04/1973 (cidade a confirmar), certidão de Walter nascido em Valparaíso em 24/11/1937, casamento de João e Agostina e nascimento/batismo de 15/05/1906; buscar Rosa Martinez Corrêa (1930–1998) como pista de parentesco, sem pressupor filiação.",
-        "Local de nascimento e falecimento, nacionalidade e pais desconhecidos. Rosa Martinez Corrêa aparece na mesma lápide; parentesco não demonstrado."
+        "Quem eram os pais de Agostina Perez Martinez (Agostinha Peres, GM9H-2NQ)? Obter óbito de 09/04/1973 (cidade a confirmar), certidão de Walter nascido em Valparaíso em 24/11/1937, casamento de João e Agostina e nascimento/batismo de 15/05/1906; buscar os registros de Rosa Martinez Corrêa (28/01/1930–12/12/1998), irmã confirmada de Walter, para identificar os pais em comum.",
+        "Local de nascimento e falecimento, nacionalidade e pais desconhecidos. Rosa Martinez Corrêa aparece na mesma lápide e é irmã de Walter segundo a família; sua filiação continua pendente."
       ],
       "perfil_familysearch": "GM9H-2NQ",
       "conjuges": [
@@ -372,7 +375,7 @@
       "id": "justina",
       "nome": "Justina da Glória Martins",
       "sexo": "F",
-      "resumo": "Mãe de Eunice, esposa de João Angelo, filha de Guilhermina segundo relato familiar. Perfil indica o pai Jose Joaquim Martins e o nome completo da mãe; certidão pendente.",
+      "resumo": "Mãe de Eunice, esposa de João Angelo, filha de Guilhermina segundo relato familiar. Perfil indica o pai Jose Joaquim Martins e o nome completo da mãe; certidão pendente. Os documentos portugueses de 1877, 1902 e 1903 corroboram a identidade da família e os ascendentes; falta a certidão própria de Justina para confirmar a ligação ao pai.",
       "nasc": {
         "texto": "Nasce em Dobrada, SP, Brasil — 31/10/1920. Informação conforme a fonte registrada; confirmar em assento original.",
         "ano": 1920,
@@ -407,13 +410,15 @@
       "perfil_familysearch": "L5PF-26F",
       "pai": "jose-joaquim",
       "ligacao_pai": {
-        "nivel": "pista",
-        "porque": "Filiação indicada em árvore colaborativa; não foi demonstrada por documento original.",
-        "falta": "Certidão de nascimento, batismo ou casamento que identifique os pais.",
-        "contra": "Os perfis não são fontes independentes.",
+        "nivel": "provavel",
+        "porque": "Perfil e parentesco familiar com Guilhermina, casamento português do casal e batismo de um filho corroboram a hipótese.",
         "docs": [
-          "fs-justina"
-        ]
+          "fs-justina",
+          "meles-casamento-martins-costa-1902",
+          "lamalonga-batismo-antonio-jose-1903"
+        ],
+        "falta": "Certidão de Justina identificando o pai.",
+        "contra": "O casamento dos presumidos pais e nascimento do irmão não demonstram por si a filiação de Justina."
       },
       "mae": "guilhermina",
       "ligacao_mae": {
@@ -645,13 +650,13 @@
       "id": "guilhermina",
       "nome": "Guilhermina da Conceição Costa",
       "sexo": "F",
-      "resumo": "Nome completo, origem portuguesa e pais encontrados no perfil; Guilhermina já constava no relato familiar como mãe de Justina. O perfil não estabelece a freguesia natal específica. Meles é apenas o local de casamento informado, ainda sem ato original; não presumir nascimento em Meles.",
+      "resumo": "Batizada em 05/07/1877, assento n.º 12. O próprio batismo e o casamento comprovam António Aníbal e Bárbara dos Santos; o batismo do filho António José (1903) cita Maria de Jesus, divergência preservada. Nascimento e grafias conforme leitura preliminar. Ano 1875 do perfil substituído por 1877. Natural de Meles; óbito no estado de São Paulo e sobrenome Costa (perfil) ainda carecem de ato próprio.",
       "nasc": {
-        "texto": "Nasce em Macedo de Cavaleiros, Bragança, Portugal — 1875. Informação conforme a fonte registrada; confirmar em assento original.",
-        "ano": 1875,
-        "cidade": "Macedo de Cavaleiros, Bragança, Portugal",
+        "ano": 1877,
+        "texto": "Nasce em Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal — 14/06/1877. Leitura preliminar do assento original.",
+        "cidade": "Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal",
         "docs": [
-          "fs-guilhermina"
+          "meles-batismo-guilhermina-1877"
         ]
       },
       "morte": {
@@ -663,35 +668,44 @@
       },
       "fatos": [
         {
-          "texto": "Casa com José Joaquim Martins — Meles, Bragança, Portugal (data não informada) (perfil colaborativo; certidão pendente).",
+          "texto": "Batizada em Meles em 05/07/1877, assento n.º 12.",
           "docs": [
-            "fs-guilhermina"
-          ]
+            "meles-batismo-guilhermina-1877"
+          ],
+          "ano": 1877
+        },
+        {
+          "texto": "Casa com José Joaquim em Meles em 14/04/1902.",
+          "docs": [
+            "meles-casamento-martins-costa-1902"
+          ],
+          "ano": 1902
         }
       ],
       "duvidas": [
-        "Comprovar nome completo, naturalidade e pais de Guilhermina. Localizar batismo de 1875 no concelho de Macedo de Cavaleiros e casamento em Meles. Pais indicados: António Aníbal e Bárbara dos Santos. O catálogo de Meles não apresenta o fim do século XIX. Buscar certidões dos filhos e registros de passaportes para identificar a freguesia natal."
+        "Batismo 1877 e casamento 1902 localizados; ambos confirmam António Aníbal e Bárbara dos Santos. Conferir grafias dos avós e identificar passaporte, óbito e certidão de Justina; investigar a divergência Maria de Jesus (1903)."
       ],
       "perfil_familysearch": "LYFX-ZYH",
       "pai": "antonio-anibal",
       "ligacao_pai": {
-        "nivel": "pista",
-        "porque": "Filiação indicada em árvore colaborativa; não foi demonstrada por documento original.",
-        "falta": "Certidão de nascimento, batismo ou casamento que identifique os pais.",
-        "contra": "Os perfis não são fontes independentes.",
+        "nivel": "provado",
+        "porque": "O próprio batismo, n.º 12, e o casamento nomeiam António Aníbal.",
         "docs": [
-          "fs-guilhermina"
+          "meles-batismo-guilhermina-1877",
+          "meles-casamento-martins-costa-1902",
+          "lamalonga-batismo-antonio-jose-1903"
         ]
       },
       "mae": "barbara-santos",
       "ligacao_mae": {
-        "nivel": "pista",
-        "porque": "Filiação indicada em árvore colaborativa; não foi demonstrada por documento original.",
-        "falta": "Certidão de nascimento, batismo ou casamento que identifique os pais.",
-        "contra": "Os perfis não são fontes independentes.",
+        "nivel": "provado",
+        "porque": "O próprio batismo e o casamento identificam Bárbara dos Santos.",
         "docs": [
-          "fs-guilhermina"
-        ]
+          "meles-batismo-guilhermina-1877",
+          "meles-casamento-martins-costa-1902",
+          "lamalonga-batismo-antonio-jose-1903"
+        ],
+        "contra": "Batismo do filho em 1903 cita Maria de Jesus; os dois atos diretos prevalecem. Não fundir as duas mulheres."
       },
       "conjuges": [
         "jose-joaquim"
@@ -884,45 +898,46 @@
       "id": "jose-joaquim",
       "nome": "José Joaquim Martins",
       "sexo": "M",
-      "resumo": "Pai de Justina indicado no perfil dela; identidade do casal corroborada pelos filhos e pelo relato de Guilhermina. Falta certidão. Revisão 28/12/2026: livro de batismos de Lamalonga 1862–1877 localizado (cota PT/ADBGC/PRQ/MCD17/001/00007). Leitura preliminar da seção de 1875 sem assento nominal seguro; ano e freguesia permanecem hipóteses documentais.",
+      "resumo": "José Joaquim no casamento original, filho de José da Salvação e Maria Roza; natural/batizado em Lamalonga. Batismo do filho António José indica Joaquim José e confirma os avós paternos. O ano de 1875 vem do perfil e ainda não foi confirmado em batismo próprio; leitura preliminar de 1875 no livro de Lamalonga sem correspondência segura. O elo com Justina depende também de certidão brasileira.",
       "nasc": {
-        "texto": "Nasce em Lamalonga, Macedo de Cavaleiros, Bragança, Portugal — 1875. Informação conforme a fonte registrada; confirmar em assento original.",
         "ano": 1875,
+        "texto": "Nasce em Lamalonga, Macedo de Cavaleiros, Bragança, Portugal — 1875. Naturalidade documentada; ano do perfil ainda não confirmado.",
         "cidade": "Lamalonga, Macedo de Cavaleiros, Bragança, Portugal",
         "docs": [
+          "meles-casamento-martins-costa-1902",
+          "lamalonga-batismo-antonio-jose-1903",
           "fs-jose-martins"
         ]
       },
       "fatos": [
         {
-          "texto": "Casa com Guilhermina da Conceição Costa — Meles, Bragança, Portugal (data não informada) (perfil colaborativo; certidão pendente).",
+          "texto": "Casa com Guilhermina da Conceição em Meles em 14/04/1902.",
           "docs": [
-            "fs-jose-martins"
-          ]
+            "meles-casamento-martins-costa-1902"
+          ],
+          "ano": 1902
         }
       ],
       "duvidas": [
-        "Confirmar a ascendência portuguesa de José Joaquim Martins. Verificar livro de batismos PT/ADBGC/PRQ/MCD17/001/00007 (1862–1877); 1875 nas imagens 192–207. Leitura preliminar sem correspondência segura: procurar José sem sobrenome, anos adjacentes e batismos de irmãos (1865, 1867, 1870, 1872). Buscar passaporte e os registros brasileiros de Justina e irmãos."
+        "Localizar batismo individual em Lamalonga (1875 ou anos adjacentes); casamento original de 1902 já confirma filiação."
       ],
       "perfil_familysearch": "GK2B-QWC",
       "pai": "jose-salvacao",
       "ligacao_pai": {
-        "nivel": "pista",
-        "porque": "Filiação indicada em árvore colaborativa; não foi demonstrada por documento original.",
-        "falta": "Certidão de nascimento, batismo ou casamento que identifique os pais.",
-        "contra": "Os perfis não são fontes independentes.",
+        "nivel": "provado",
+        "porque": "Pai identificado no casamento e batismo do filho.",
         "docs": [
-          "fs-jose-martins"
+          "meles-casamento-martins-costa-1902",
+          "lamalonga-batismo-antonio-jose-1903"
         ]
       },
       "mae": "maria-roza",
       "ligacao_mae": {
-        "nivel": "pista",
-        "porque": "Filiação indicada em árvore colaborativa; não foi demonstrada por documento original.",
-        "falta": "Certidão de nascimento, batismo ou casamento que identifique os pais.",
-        "contra": "Os perfis não são fontes independentes.",
+        "nivel": "provado",
+        "porque": "Mãe identificada no casamento e batismo do filho.",
         "docs": [
-          "fs-jose-martins"
+          "meles-casamento-martins-costa-1902",
+          "lamalonga-batismo-antonio-jose-1903"
         ]
       },
       "conjuges": [
@@ -933,7 +948,7 @@
       "id": "jose-salvacao",
       "nome": "José da Salvação",
       "sexo": "M",
-      "resumo": "Filiação indicada no perfil genealógico do descendente; falta consultar o assento individual. Datas não informadas quando ausentes.",
+      "resumo": "De Lamalonga segundo os atos do filho e neto; não foi localizada sua certidão de nascimento/óbito.",
       "perfil_familysearch": "PM27-H1T",
       "conjuges": [
         "maria-roza"
@@ -943,7 +958,7 @@
       "id": "maria-roza",
       "nome": "Maria Roza",
       "sexo": "F",
-      "resumo": "Filiação indicada no perfil genealógico do descendente; falta consultar o assento individual. Datas não informadas quando ausentes.",
+      "resumo": "Maria Roza no casamento, Maria Rosa no batismo do neto; de Lamalonga. Não foram localizadas datas de nascimento ou óbito.",
       "perfil_familysearch": "PM2Q-B65",
       "conjuges": [
         "jose-salvacao"
@@ -953,20 +968,102 @@
       "id": "antonio-anibal",
       "nome": "António Aníbal",
       "sexo": "M",
-      "resumo": "Filiação indicada no perfil genealógico do descendente; falta consultar o assento individual. Datas não informadas quando ausentes.",
+      "resumo": "Natural e batizado em Meles; jornaleiro, residente em Meles em 1877. Casado em Arcas segundo batismo da filha. Pais: Francisco António da Costa e Valentina Maria. Datas de nascimento/óbito e atos próprios pendentes.",
       "perfil_familysearch": "PM2K-69J",
       "conjuges": [
         "barbara-santos"
+      ],
+      "nasc": {
+        "texto": "Natural de Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal (assento de batismo da filha; data desconhecida).",
+        "cidade": "Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal",
+        "docs": [
+          "meles-batismo-guilhermina-1877"
+        ]
+      },
+      "pai": "francisco-antonio-da-costa",
+      "mae": "valentina-maria",
+      "ligacao_pai": {
+        "nivel": "provado",
+        "porque": "Avô identificado no batismo original de Guilhermina.",
+        "docs": [
+          "meles-batismo-guilhermina-1877"
+        ]
+      },
+      "ligacao_mae": {
+        "nivel": "provado",
+        "porque": "Avó identificada no batismo original de Guilhermina.",
+        "docs": [
+          "meles-batismo-guilhermina-1877"
+        ]
+      },
+      "fatos": [
+        {
+          "texto": "Casaram-se na freguesia de Arcas, antes de junho de 1877; data exata desconhecida.",
+          "docs": [
+            "meles-batismo-guilhermina-1877"
+          ]
+        },
+        {
+          "texto": "Jornaleiro(a), residente em Meles em 1877.",
+          "docs": [
+            "meles-batismo-guilhermina-1877"
+          ],
+          "ano": 1877
+        }
+      ],
+      "duvidas": [
+        "Buscar casamento em Arcas e assentos próprios de nascimento e óbito."
       ]
     },
     {
       "id": "barbara-santos",
       "nome": "Bárbara dos Santos",
       "sexo": "F",
-      "resumo": "Filiação indicada no perfil genealógico do descendente; falta consultar o assento individual. Datas não informadas quando ausentes.",
+      "resumo": "Natural de Nozelos, freguesia de Arcas, onde casou; jornaleira, residente em Meles. Pais José Joaquim e Doroteia de Jesus, de Nozelos. Batismo e casamento da filha concordam; referência divergente a Maria de Jesus no batismo do neto não substitui Bárbara. Datas e atos próprios ainda pendentes.",
       "perfil_familysearch": "GS6H-756",
       "conjuges": [
         "antonio-anibal"
+      ],
+      "nasc": {
+        "texto": "Natural de Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal (assento de batismo da filha; data desconhecida).",
+        "cidade": "Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal",
+        "docs": [
+          "meles-batismo-guilhermina-1877"
+        ]
+      },
+      "pai": "jose-joaquim-nozelos",
+      "mae": "doroteia-de-jesus",
+      "ligacao_pai": {
+        "nivel": "provado",
+        "porque": "Avô identificado no batismo original de Guilhermina.",
+        "docs": [
+          "meles-batismo-guilhermina-1877"
+        ]
+      },
+      "ligacao_mae": {
+        "nivel": "provado",
+        "porque": "Avó identificada no batismo original de Guilhermina.",
+        "docs": [
+          "meles-batismo-guilhermina-1877"
+        ]
+      },
+      "fatos": [
+        {
+          "texto": "Casaram-se na freguesia de Arcas, antes de junho de 1877; data exata desconhecida.",
+          "docs": [
+            "meles-batismo-guilhermina-1877"
+          ]
+        },
+        {
+          "texto": "Jornaleiro(a), residente em Meles em 1877.",
+          "docs": [
+            "meles-batismo-guilhermina-1877"
+          ],
+          "ano": 1877
+        }
+      ],
+      "duvidas": [
+        "Buscar casamento em Arcas e assentos próprios de nascimento e óbito."
       ]
     },
     {
@@ -1350,43 +1447,53 @@
       "id": "antonio-j-m-1903",
       "nome": "Antônio José Martins",
       "sexo": "M",
-      "resumo": "Consta nos perfis familiares; certidão individual pendente.",
+      "resumo": "Nascido em Lamalonga; assento n.º 27, 1903, filho de Joaquim José e Guilhermina da Conceição. Falecimento e casamento conforme perfil colaborativo, não verificados em certidão.",
       "nasc": {
-        "texto": "Nasce — 1903. Informação conforme a fonte registrada; confirmar em assento original.",
         "ano": 1903,
+        "texto": "Nasce em Lamalonga, Macedo de Cavaleiros, Bragança, Portugal — 07/08/1903. Assento de batismo original.",
+        "cidade": "Lamalonga, Macedo de Cavaleiros, Bragança, Portugal",
         "docs": [
-          "fs-justina"
+          "lamalonga-batismo-antonio-jose-1903"
         ]
       },
       "morte": {
-        "texto": "Falece — 1951. Informação conforme a fonte registrada; confirmar em assento original.",
         "ano": 1951,
+        "texto": "Falece em Andradina, SP, Brasil em 20/04/1951 (perfil colaborativo; certidão pendente).",
+        "cidade": "Andradina, SP, Brasil",
+        "lugar": "andradina",
         "docs": [
-          "fs-justina"
+          "fs-antonio-jose-martins"
         ]
       },
-      "distante": "Parente colateral identificado; verificar filiações indicadas.",
+      "distante": "Irmão de Justina indicado nos perfis; filiação comprovada em batismo original.",
       "perfil_familysearch": "GXSY-P5W",
       "pai": "jose-joaquim",
       "ligacao_pai": {
-        "nivel": "pista",
-        "porque": "Filiação indicada em árvore colaborativa; não foi demonstrada por documento original.",
-        "falta": "Certidão de nascimento, batismo ou casamento que identifique os pais.",
-        "contra": "Os perfis não são fontes independentes.",
+        "nivel": "provado",
+        "porque": "Assento de batismo n.º 27 identifica Joaquim José; casamento de 1902 registra José Joaquim.",
         "docs": [
-          "fs-justina"
+          "lamalonga-batismo-antonio-jose-1903",
+          "meles-casamento-martins-costa-1902"
         ]
       },
       "mae": "guilhermina",
       "ligacao_mae": {
-        "nivel": "pista",
-        "porque": "Filiação indicada em árvore colaborativa; não foi demonstrada por documento original.",
-        "falta": "Certidão de nascimento, batismo ou casamento que identifique os pais.",
-        "contra": "Os perfis não são fontes independentes.",
+        "nivel": "provado",
+        "porque": "Assento de batismo n.º 27 identifica Guilhermina da Conceição.",
         "docs": [
-          "fs-justina"
+          "lamalonga-batismo-antonio-jose-1903",
+          "meles-casamento-martins-costa-1902"
         ]
-      }
+      },
+      "fatos": [
+        {
+          "texto": "Casamento com Maria de Jesus Martins em Irapuã em 28/07/1928 (perfil colaborativo).",
+          "docs": [
+            "fs-antonio-jose-martins"
+          ],
+          "ano": 1928
+        }
+      ]
     },
     {
       "id": "raquella-m",
@@ -1632,6 +1739,48 @@
       }
     },
     {
+      "id": "antonio-b-m",
+      "nome": "Antonio Bergamo Martins",
+      "sexo": "M",
+      "resumo": "Consta nos perfis de João Angelo e Justina; certidão pendente. Falecimento confirmado por Silvio em 28/12/2026; data e local não informados. Filiação indicada nos perfis, certidão ainda pendente.",
+      "nasc": {
+        "texto": "Nasce — 1938. Informação conforme a fonte registrada; confirmar em assento original.",
+        "ano": 1938,
+        "docs": [
+          "fs-joao-angelo"
+        ]
+      },
+      "morte": {
+        "texto": "Falecimento confirmado pela família em 28/12/2026; data e local de falecimento não informados.",
+        "docs": [
+          "relato-antonio-bergamo-martins",
+          "fs-joao-angelo"
+        ]
+      },
+      "distante": "Parente colateral identificado; verificar filiações indicadas.",
+      "perfil_familysearch": "GSFP-HS9",
+      "pai": "joao-angelo",
+      "ligacao_pai": {
+        "nivel": "pista",
+        "porque": "Filiação indicada em árvore colaborativa; não foi demonstrada por documento original.",
+        "falta": "Certidão de nascimento, batismo ou casamento que identifique os pais.",
+        "contra": "Os perfis não são fontes independentes.",
+        "docs": [
+          "fs-joao-angelo"
+        ]
+      },
+      "mae": "justina",
+      "ligacao_mae": {
+        "nivel": "pista",
+        "porque": "Filiação indicada em árvore colaborativa; não foi demonstrada por documento original.",
+        "falta": "Certidão de nascimento, batismo ou casamento que identifique os pais.",
+        "contra": "Os perfis não são fontes independentes.",
+        "docs": [
+          "fs-joao-angelo"
+        ]
+      }
+    },
+    {
       "id": "jose-flavio-b",
       "nome": "José Flavio Bergamo",
       "sexo": "M",
@@ -1672,6 +1821,105 @@
           "fs-joao-angelo"
         ]
       }
+    },
+    {
+      "id": "rosa-martinez-correa",
+      "nome": "Rosa Martinez Corrêa",
+      "sexo": "F",
+      "resumo": "Irmã de Walter Alcaras Peres, relação confirmada por Silvio em 28/12/2026. A lápide compartilhada com Agostina Perez Martinez informa o nome e as datas. Ainda não sabemos se eram irmãos pelos dois pais ou meio-irmãos; a mãe e o pai de Rosa precisam ser confirmados. Sua certidão de nascimento, casamento ou óbito pode ajudar a identificar os pais de Agostina.",
+      "nasc": {
+        "texto": "Nascimento: 28/01/1930. Conforme a lápide; cidade não informada.",
+        "ano": 1930,
+        "docs": [
+          "epigrafe-agostina"
+        ]
+      },
+      "morte": {
+        "texto": "Falecimento: 12/12/1998. Conforme a lápide; cidade não informada.",
+        "ano": 1998,
+        "docs": [
+          "epigrafe-agostina"
+        ]
+      },
+      "distante": "Parente colateral identificado; verificar filiações indicadas.",
+      "duvidas": [
+        "Quais eram os pais de Rosa Martinez Corrêa, irmã de Walter? Localizar nascimento de 28/01/1930, casamento (sobrenome Corrêa, hipótese de pesquisa) e óbito de 12/12/1998. Verificar se era filha de Agostina, de João ou de ambos, e se os assentos registram avós."
+      ],
+      "irmaos_confirmados": [
+        "walter"
+      ]
+    },
+    {
+      "id": "francisco-antonio-da-costa",
+      "nome": "Francisco António da Costa",
+      "sexo": "M",
+      "resumo": "Pai de António Aníbal. Identificado no batismo original da neta Guilhermina, de 1877. Local associado: Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal; não há data nem ato de nascimento/óbito. Grafia manuscrita preliminar.",
+      "fatos": [
+        {
+          "texto": "Referenciado como avô/avó de Guilhermina, de Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal.",
+          "docs": [
+            "meles-batismo-guilhermina-1877"
+          ],
+          "ano": 1877
+        }
+      ],
+      "conjuges": [
+        "valentina-maria"
+      ]
+    },
+    {
+      "id": "valentina-maria",
+      "nome": "Valentina Maria",
+      "sexo": "F",
+      "resumo": "Mãe de António Aníbal. Identificado no batismo original da neta Guilhermina, de 1877. Local associado: Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal; não há data nem ato de nascimento/óbito. Grafia manuscrita preliminar.",
+      "fatos": [
+        {
+          "texto": "Referenciado como avô/avó de Guilhermina, de Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal.",
+          "docs": [
+            "meles-batismo-guilhermina-1877"
+          ],
+          "ano": 1877
+        }
+      ],
+      "conjuges": [
+        "francisco-antonio-da-costa"
+      ]
+    },
+    {
+      "id": "jose-joaquim-nozelos",
+      "nome": "José Joaquim",
+      "sexo": "M",
+      "resumo": "Pai de Bárbara dos Santos. Identificado no batismo original da neta Guilhermina, de 1877. Local associado: Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal; não há data nem ato de nascimento/óbito. Grafia manuscrita preliminar.",
+      "fatos": [
+        {
+          "texto": "Referenciado como avô/avó de Guilhermina, de Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal.",
+          "docs": [
+            "meles-batismo-guilhermina-1877"
+          ],
+          "ano": 1877
+        }
+      ],
+      "conjuges": [
+        "doroteia-de-jesus"
+      ]
+    },
+    {
+      "id": "doroteia-de-jesus",
+      "nome": "Doroteia de Jesus",
+      "sexo": "F",
+      "resumo": "Mãe de Bárbara dos Santos. Identificado no batismo original da neta Guilhermina, de 1877. Local associado: Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal; não há data nem ato de nascimento/óbito. Grafia manuscrita preliminar.",
+      "fatos": [
+        {
+          "texto": "Referenciado como avô/avó de Guilhermina, de Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal.",
+          "docs": [
+            "meles-batismo-guilhermina-1877"
+          ],
+          "ano": 1877
+        }
+      ],
+      "conjuges": [
+        "jose-joaquim-nozelos"
+      ]
     }
   ],
   "lugares": [
@@ -2031,6 +2279,7 @@
       "link": "https://ancestors.familysearch.org/en/L5PD-B8X/jo%C3%A3o-angelo-bergamo-1915-2009",
       "pessoas": [
         "joao-angelo",
+        "antonio-b-m",
         "jose-flavio-b"
       ]
     },
@@ -2058,7 +2307,7 @@
       "titulo": "José Joaquim Martins — GK2B-QWC",
       "onde": "Lamalonga, Macedo de Cavaleiros, Bragança, Portugal",
       "lido": "só índice",
-      "explicacao": "Perfil indica nascimento em Lamalonga, filho de Jose da Salvação e Maria Roza, casamento com Guilhermina da Conceição Costa em Meles, Bragança (sem data). Lista oito filhos incluindo Justina; 23 fontes. Na revisão de 28/12/2026, perfis enumeram como possíveis irmãos Francisco Manoel (1865, PM2Q-22R), Angelica de Jesus Negreda (1867–1940, PM2Q-HFS), Joaquim Jose (1870, PM22-4PT) e Maria das Dores (1872, PMLX-FKS). Ainda não conferidos nos batismos. Árvore colaborativa; batismo de 1875, casamento e identificação dos pais ainda não conferidos nos atos originais. As primeiras referências públicas são da coleção de registro civil brasileiro, mas a listagem completa e as imagens estão restritas à autenticação; as relações no mesmo sistema não são fontes independentes.",
+      "explicacao": "Perfil indica nascimento em Lamalonga, filho de Jose da Salvação e Maria Roza, casamento com Guilhermina da Conceição Costa em Meles, Bragança (sem data). Lista oito filhos incluindo Justina; 23 fontes. Na revisão de 28/12/2026, perfis enumeram como possíveis irmãos Francisco Manoel (1865, PM2Q-22R), Angelica de Jesus Negreda (1867–1940, PM2Q-HFS), Joaquim Jose (1870, PM22-4PT) e Maria das Dores (1872, PMLX-FKS). Ainda não conferidos nos batismos. Perfil colaborativo. A filiação e naturalidade foram corroboradas pelo casamento em Meles (1902) e batismo do filho (1903); nascimento em 1875 e demais datas ainda não conferidos no assento próprio.",
       "credito": "Acervo familiar ou fonte indicada",
       "link": "https://ancestors.familysearch.org/en/GK2B-QWC/jose-joaquim-martins-1875",
       "pessoas": [
@@ -2072,7 +2321,7 @@
       "titulo": "Guilhermina da Conceição Costa — LYFX-ZYH",
       "onde": "Macedo de Cavaleiros, Bragança, Portugal",
       "lido": "só índice",
-      "explicacao": "Perfil indica nascimento em 1875, filha de Antonio Anibal e Barbara dos Santos, casamento com José Joaquim Martins em Meles, oito filhos incluindo Justina, óbito em São Paulo. 22 fontes. Nome completo e filiação extraídos de perfil colaborativo, não de certidão original. Data e freguesia exata de nascimento não demonstradas. Listagem pública mostra registros civis brasileiros, mas não permite verificar a integralidade dos documentos sem autenticação.",
+      "explicacao": "Perfil indica nascimento em 1875, filha de Antonio Anibal e Barbara dos Santos, casamento com José Joaquim Martins em Meles, oito filhos incluindo Justina, óbito em São Paulo. 22 fontes. O perfil indica 1875, corrigido pelo assento de batismo de 1877, e pais corroborados por batismo e casamento. A data de óbito e o sobrenome Costa no nome completo ainda dependem de fonte própria.",
       "credito": "Acervo familiar ou fonte indicada",
       "link": "https://ancestors.familysearch.org/en/LYFX-ZYH/guilhermina-da-concei%C3%A7%C3%A3o-costa-1875",
       "pessoas": [
@@ -2185,7 +2434,7 @@
       "titulo": "Meles — paróquia de São Pedro",
       "onde": "Macedo de Cavaleiros, Bragança",
       "lido": "só índice",
-      "explicacao": "Catálogo Tombo identifica a paróquia de São Pedro de Meles. A relação pública consultada não lista casamentos do fim do século XIX; recuperar a data exata pelo batismo dos filhos e consultar custódia do registro mais recente. Não localizado o casamento do casal Martins–Costa. Ausência no catálogo não significa ausência de acervo físico.",
+      "explicacao": "Catálogo Tombo identifica a paróquia de São Pedro de Meles. A relação pública consultada não lista casamentos do fim do século XIX; recuperar a data exata pelo batismo dos filhos e consultar custódia do registro mais recente. Revisão: registros do século XIX estão incluídos no fundo de Ala MCD01; assentos de Guilhermina localizados. A lacuna na listagem de Meles foi superada consultando o fundo de Ala, não indica ausência de acervo.",
       "credito": "Acervo familiar ou fonte indicada",
       "link": "https://tombo.pt/f/mcd41"
     },
@@ -2289,12 +2538,13 @@
       "titulo": "Lápide — Agostina Perez Martinez",
       "onde": "Local do cemitério não identificado",
       "lido": "imagem",
-      "explicacao": "Inscrição: Agostina Perez Martinez, nascimento 15-05-1906 e óbito 09-04-1973. Na mesma placa: Rosa Martinez Corrêa, 28-01-1930 – 12-12-1998. Identificação de Agostina como bisavó apoiada pelo contexto familiar. A lápide é evidência memorial, não um registro civil. Não informa filiação, nacionalidade, cidades de nascimento/óbito nem parentesco com Rosa; datas a conferir com os assentos.",
+      "explicacao": "Inscrição: Agostina Perez Martinez, nascimento 15-05-1906 e óbito 09-04-1973. Na mesma placa: Rosa Martinez Corrêa, 28-01-1930 – 12-12-1998. Identificação de Agostina como bisavó apoiada pelo contexto familiar. A lápide é evidência memorial, não um registro civil. Não informa filiação, nacionalidade ou cidades de nascimento/óbito. Rosa é irmã de Walter segundo confirmação familiar, mas os pais de Rosa ainda não foram identificados documentalmente.",
       "credito": "Acervo familiar ou fonte indicada",
       "imagem": "evidencias/1973_lapide_agostina-perez-martinez.webp",
       "ano": 1973,
       "pessoas": [
-        "agostinha"
+        "agostinha",
+        "rosa-martinez-correa"
       ],
       "transcricao": "Agostina Perez Martinez ★ 15-05-1906 † 09-04-1973. Rosa Martinez Corrêa ★ 28-01-1930 † 12-12-1998."
     },
@@ -2343,6 +2593,29 @@
       ]
     },
     {
+      "id": "relato-antonio-bergamo-martins",
+      "titulo": "Confirmação familiar do falecimento de Antonio Bergamo Martins",
+      "onde": "Local não informado",
+      "lido": "livro",
+      "explicacao": "Falecimento confirmado pela família em 28/12/2026. Data, local e certidão de óbito ainda pendentes; não confirma documentalmente a filiação.",
+      "credito": "Acervo familiar ou fonte indicada",
+      "pessoas": [
+        "antonio-b-m"
+      ]
+    },
+    {
+      "id": "relato-rosa-martinez-correa",
+      "titulo": "Confirmação familiar — Rosa Martinez Corrêa, irmã de Walter",
+      "onde": "Local não informado",
+      "lido": "livro",
+      "explicacao": "A família confirmou que Rosa Martinez Corrêa é irmã de Walter Alcaras Peres. Não se presume filiação pela mesma mãe, pelo mesmo pai ou por ambos. Buscar certidões de Rosa.",
+      "credito": "Acervo familiar ou fonte indicada",
+      "pessoas": [
+        "rosa-martinez-correa",
+        "walter"
+      ]
+    },
+    {
       "id": "fs-familia",
       "titulo": "FamilySearch: Angelo Bergamo e Catharina Pianca — família",
       "lido": "só índice",
@@ -2354,6 +2627,98 @@
         "joao-angelo"
       ],
       "explicacao": "A árvore colaborativa indica casamento de 1891 e o filho João Angelo. As capturas completas permanecem no acervo privado. Não equivale à certidão original."
+    },
+    {
+      "id": "meles-batismo-guilhermina-1877",
+      "titulo": "Batismo de Guilhermina da Conceição — Meles, n.º 12 (1877)",
+      "onde": "Arquivo Distrital de Bragança — Ala/Meles",
+      "lido": "imagem",
+      "explicacao": "Assento n.º 12 (Melles), imagem 144, livro de 1862–1877, cota PT/ADBGC/PRQ/MCD01/001/00004. Batismo de Guilhermina da Conceição em 05/07/1877, na igreja de Meles, freguesia de Ala. Leitura preliminar: nascida em Meles em 14/06/1877. Filha legítima de António Aníbal, natural e batizado em Meles, e Bárbara dos Santos, natural de Nozelos, freguesia de Arcas, onde os pais foram recebidos (casaram); jornaleiros, moradores em Meles. Neta paterna de Francisco António da Costa e Valentina Maria, de Meles; materna de José Joaquim e Doroteia de Jesus, de Nozelos. Grafias modernizadas; o texto manuscrito carece de conferência paleográfica adicional. A leitura manuscrita é preliminar; o assento comprova filiação e naturalidades declaradas e identifica os avós. Não informa as datas de nascimento/óbito dos pais e avós.",
+      "credito": "Arquivo Distrital de Bragança — Digitarq (CC BY-SA 4.0)",
+      "link": "https://digitarq.arquivos.pt/fileViewer/1fe1fd9871b04c1b87d55409d0bbbbca?isRepresentation=false&selectedFile=38027868&fileType=IMAGE",
+      "pessoas": [
+        "guilhermina",
+        "antonio-anibal",
+        "barbara-santos",
+        "francisco-antonio-da-costa",
+        "valentina-maria",
+        "jose-joaquim-nozelos",
+        "doroteia-de-jesus"
+      ]
+    },
+    {
+      "id": "meles-casamento-martins-costa-1902",
+      "titulo": "Casamento de José Joaquim e Guilhermina — Meles (1902)",
+      "onde": "Arquivo Distrital de Bragança — Ala/Meles",
+      "lido": "imagem",
+      "explicacao": "Assento de casamento n.º 1 de Meles, imagem 4, livro de 1902, cota PT/ADBGC/PRQ/MCD01/002/00021. Leitura: casamento em 14/04/1902, igreja de São Pedro de Meles. José Joaquim, solteiro, filho legítimo de José da Salvação e Maria Roza, de Lamalonga, batizado e residente em Lamalonga; Guilhermina da Conceição, solteira, de 24 anos, filha legítima de António Aníbal e Bárbara dos Santos, de Meles, batizada e residente em Meles. Corrobora a filiação do batismo de Guilhermina; a idade é compatível com nascimento em junho de 1877. Leitura preliminar do manuscrito; comprova casamento e identifica pais dos nubentes. Não comprova por si o nascimento de Justina no Brasil.",
+      "credito": "Arquivo Distrital de Bragança — Digitarq (CC BY-SA 4.0)",
+      "link": "https://digitarq.arquivos.pt/fileViewer/333cd68d91b14c1595e9f042c8c6cb80?isRepresentation=false&selectedFile=38029201&fileType=IMAGE",
+      "pessoas": [
+        "guilhermina",
+        "jose-joaquim",
+        "jose-salvacao",
+        "maria-roza",
+        "antonio-anibal",
+        "barbara-santos"
+      ]
+    },
+    {
+      "id": "lamalonga-batismo-antonio-jose-1903",
+      "titulo": "Batismo de António José — Lamalonga n.º 27 (1903)",
+      "onde": "Arquivo Distrital de Bragança — Lamalonga",
+      "lido": "imagem",
+      "explicacao": "Assento n.º 27, imagem 17, cota PT/ADBGC/PRQ/MCD17/001/00027. António José nasceu em Lamalonga em 07/08/1903; batizado em agosto de 1903. Filiação: Joaquim José (ordem dos prenomes no batismo) e Guilhermina da Conceição, ele natural de Lamalonga e ela de Meles, ali recebidos, jornaleiros residentes em Lamalonga. Avós paternos José da Salvação e Maria Rosa; maternos António Aníbal e Maria de Jesus. Esta última diverge do batismo de 1877 e casamento de 1902 da própria Guilhermina, ambos nomeando Bárbara dos Santos. A documentação direta da trisavó prevalece; não fundir as mulheres nem presumir novo casamento. A referência à avó Maria de Jesus diverge de duas fontes que identificam diretamente a mãe de Guilhermina. Não alterar a filiação preferida sem nova evidência.",
+      "credito": "Arquivo Distrital de Bragança — Digitarq (CC BY-SA 4.0)",
+      "link": "https://digitarq.arquivos.pt/fileViewer/a7362d9557a1454f9e0f0d1ec0ff74c4?isRepresentation=false&selectedFile=38058504&fileType=IMAGE",
+      "pessoas": [
+        "antonio-j-m-1903",
+        "jose-joaquim",
+        "guilhermina",
+        "jose-salvacao",
+        "maria-roza",
+        "antonio-anibal",
+        "barbara-santos"
+      ]
+    },
+    {
+      "id": "fs-antonio-jose-martins",
+      "titulo": "Antônio José Martins — GXSY-P5W",
+      "onde": "Portugal e São Paulo, Brasil",
+      "lido": "só índice",
+      "explicacao": "Perfil indica nascimento em Lamalonga em 07/08/1903, casamento com Maria de Jesus Martins em Irapuã em 28/07/1928 e falecimento em Andradina em 20/04/1951. A data natal e a filiação são corroboradas pelo assento paroquial original. 17 fontes listadas. Casamento e morte no Brasil ainda não verificados nas certidões originais.",
+      "credito": "Fonte indicada",
+      "link": "https://ancestors.familysearch.org/en/GXSY-P5W/ant%C3%B4nio-jos%C3%A9-martins-1903-1951",
+      "pessoas": [
+        "antonio-j-m-1903"
+      ]
+    },
+    {
+      "id": "ala-livros-meles",
+      "titulo": "Ala — livros paroquiais que incluem Meles (MCD01)",
+      "onde": "Arquivo Distrital de Bragança",
+      "lido": "só índice",
+      "explicacao": "Os registros de Meles após 1859 aparecem catalogados sob Ala, PT/ADBGC/PRQ/MCD01. Localizados os assentos de 1877 e 1902, apesar da lacuna aparente no catálogo de Meles. Para pesquisar os pais de Guilhermina, usar também a freguesia de Arcas (Nozelos), onde o batismo declara que se casaram. Catálogo serve para encontrar livros, não prova filiações por si.",
+      "credito": "Fonte indicada",
+      "link": "https://tombo.pt/f/mcd01",
+      "pessoas": [
+        "guilhermina",
+        "antonio-anibal",
+        "barbara-santos"
+      ]
+    },
+    {
+      "id": "fs-antonio-anibal",
+      "titulo": "António Aníbal — PM2K-69J",
+      "onde": "FamilySearch",
+      "lido": "só índice",
+      "explicacao": "Perfil identifica Bárbara dos Santos (GS6H-756) como cônjuge e Guilhermina como filha; não apresentava documento histórico associado na página pública consultada. O perfil não é a prova documental; batismo de 1877 e casamento de 1902 sustentam a filiação e a origem.",
+      "credito": "Fonte indicada",
+      "link": "https://ancestors.familysearch.org/en/PM2K-69J/antonio-anibal-",
+      "pessoas": [
+        "antonio-anibal",
+        "barbara-santos"
+      ]
     }
   ],
   "livro": [
@@ -2382,10 +2747,11 @@
     {
       "titulo": "Agostina Perez Martinez",
       "texto": [
-        "A fotografia da lápide revela o nome completo e as datas de nascimento e óbito. Ainda não sabemos os nomes dos pais nem a naturalidade. Duas homônimas na Hospedaria foram excluídas pela idade."
+        "A fotografia da lápide revela o nome completo e as datas de nascimento e óbito. Na mesma lápide, Rosa Martinez Corrêa foi confirmada como irmã de Walter. A filiação de Rosa e os pais e a naturalidade de Agostina ainda são desconhecidos. Duas homônimas na Hospedaria foram excluídas pela idade."
       ],
       "pessoas": [
-        "agostinha"
+        "agostinha",
+        "rosa-martinez-correa"
       ],
       "lugares": [],
       "imagem": {
@@ -2418,19 +2784,27 @@
       ]
     },
     {
-      "titulo": "Martins e Costa: a pista portuguesa",
+      "titulo": "Martins e Costa: três assentos portugueses",
       "texto": [
-        "Os perfis de José Joaquim Martins e Guilhermina da Conceição Costa apontam para Macedo de Cavaleiros, em Bragança. Os livros paroquiais de Lamalonga já foram localizados, mas os atos de filiação ainda não estão confirmados."
+        "O batismo de Guilhermina (Meles, 1877) e seu casamento com José Joaquim (1902) confirmam António Aníbal e Bárbara dos Santos. O batismo revela Francisco António da Costa, Valentina Maria, José Joaquim e Doroteia de Jesus, quatro novos pentavós.",
+        "O casal era natural de Meles e Lamalonga, respectivamente. O batismo do filho António José, de 1903, confirma a região e os avós paternos; nele consta Maria de Jesus como avó materna, divergindo de dois documentos diretos de Guilhermina. Bárbara dos Santos permanece a mãe documentada. Faltam o casamento dos tetravós em Arcas e atos próprios; a certidão de Justina ainda precisa ser localizada."
       ],
       "pessoas": [
+        "guilhermina",
         "jose-joaquim",
-        "guilhermina"
+        "antonio-anibal",
+        "barbara-santos",
+        "francisco-antonio-da-costa",
+        "valentina-maria",
+        "jose-joaquim-nozelos",
+        "doroteia-de-jesus"
       ],
       "lugares": [],
       "fontes": [
-        "fs-jose-martins",
-        "fs-guilhermina",
-        "lamalonga-batismos-1862-1877"
+        "meles-batismo-guilhermina-1877",
+        "meles-casamento-martins-costa-1902",
+        "lamalonga-batismo-antonio-jose-1903",
+        "ala-livros-meles"
       ]
     }
   ],
@@ -2465,8 +2839,8 @@
       "titulo": "Agostina Perez Martinez — origem e filiação por descobrir",
       "status": "Nome e datas na lápide; origem em investigação",
       "evidencia": "Lápide: Agostina Perez Martinez (15/05/1906–09/04/1973). Duas homônimas exatas no índice oficial: Agustina Perez Martinez nascida em 1881 (chegada 1912) e outra de 32 anos em 1914; ambas incompatíveis com a idade esperada. Candidatas anteriores Perez Cano (Guazamara, 1908), Perez Haro (1907) e Quesada Perez (c. 1901) têm sobrenomes/datas divergentes.",
-      "limite": "Nenhuma matrícula demonstrou vínculo com Agostina, João ou Walter. Não se pode concluir local de nascimento, nacionalidade ou parentesco pelo nome espanhol. A lápide traz Rosa Martinez Corrêa (1930–1998), possível parente, sem vínculo definido.",
-      "proximo": "Localizar certidão de óbito de 09/04/1973 e nascimento de Walter em Valparaíso, 24/11/1937, buscando avós maternos; buscar casamento/união João × Agostina, nascimento/batismo em 15/05/1906 e registros de Rosa. Cruzar variantes Agostina/Agustina/Agostinha, Perez/Pérez/Peres, Martinez/Martínez/Martins, sem presumir equivalência documental.",
+      "limite": "Nenhuma matrícula demonstrou vínculo com Agostina, João ou Walter. Não se pode concluir local de nascimento, nacionalidade ou parentesco pelo nome espanhol. A lápide traz Rosa Martinez Corrêa (1930–1998), agora confirmada como irmã de Walter. Filiação de Rosa ainda não estabelecida.",
+      "proximo": "Localizar certidão de óbito de 09/04/1973 e nascimento de Walter em Valparaíso, 24/11/1937, buscando avós maternos; buscar casamento/união João × Agostina, nascimento/batismo em 15/05/1906 e registros de Rosa. Cruzar variantes Agostina/Agustina/Agostinha, Perez/Pérez/Peres, Martinez/Martínez/Martins, sem presumir equivalência documental. Priorizar também o nascimento de Rosa em 28/01/1930, casamento (sobrenome Corrêa) e óbito em 12/12/1998.",
       "fontes": [
         "epigrafe-agostina",
         "fs-walter",
@@ -2476,7 +2850,8 @@
         "mi-agustina-cano",
         "mi-agustina-haro",
         "mi-agustina-quesada",
-        "cnj-valparaiso"
+        "cnj-valparaiso",
+        "relato-rosa-martinez-correa"
       ]
     },
     {
@@ -2579,22 +2954,24 @@
     },
     {
       "titulo": "Martins–Costa: origem na região de Bragança",
-      "status": "Corroboração por perfis — documentos individuais pendentes",
-      "evidencia": "Perfis de Justina e dos pais indicam José Joaquim (Lamalonga) e Guilhermina da Conceição Costa (Macedo de Cavaleiros), nascidos em 1875 e casados em Meles. Filiação encontrada: José da Salvação e Maria Roza; António Aníbal e Bárbara dos Santos.",
-      "limite": "Vínculos novos inseridos provisoriamente com fonte; não considerados certidões verificadas. A data do casamento e freguesia natal exata de Guilhermina permanecem desconhecidas. Livro de batismos de Lamalonga identificado; leitura preliminar de 1875 não encontrou correspondência segura. Perfis interligados não equivalem a provas independentes.",
-      "proximo": "Pesquisar as imagens 192–207 do livro de 1862–1877, em especial variantes do nome e idades aproximadas, e os batismos dos possíveis irmãos. Obter nascimento ou casamento de Justina, passaportes portugueses e ato de casamento do casal.",
+      "status": "Três assentos originais lidos — quatro novos pentavós",
+      "evidencia": "O batismo de Guilhermina (Meles, 1877) confirma António Aníbal, Bárbara dos Santos e os quatro avós Francisco António da Costa, Valentina Maria, José Joaquim e Doroteia de Jesus. Casamento em Meles (1902) confirma os pais de ambos. Batismo de António José (Lamalonga, 1903) confirma a origem do casal e os avós paternos; cita Maria de Jesus como avó materna, divergindo dos dois registros diretos de Guilhermina.",
+      "limite": "Prioridade ao próprio batismo e casamento: Bárbara mantém-se na linha direta. Maria de Jesus permanece divergência, sem nova ligação. Grafias e datas manuscritas sujeitas à revisão. Nascimento de José Joaquim em 1875, óbitos e a ligação documental a Justina ainda requerem atos individuais. Leitura preliminar do livro de Lamalonga sem correspondência segura do batismo dele.",
+      "proximo": "Casamento de António Aníbal e Bárbara em Arcas antes de junho de 1877; batismos de ambos em Meles/Ala e Nozelos/Arcas; buscar atos dos quatro avós e certidão de Justina no Brasil. Revisar datas e grafias dos três assentos.",
       "fontes": [
+        "meles-batismo-guilhermina-1877",
+        "meles-casamento-martins-costa-1902",
+        "lamalonga-batismo-antonio-jose-1903",
+        "ala-livros-meles",
+        "fs-antonio-jose-martins",
+        "fs-antonio-anibal",
         "fs-justina",
-        "fs-jose-martins",
         "fs-guilhermina",
-        "lamalonga-catalogo",
-        "meles-catalogo",
-        "lamalonga-fundo",
-        "lamalonga-batismos-1862-1877",
-        "cepese-emigracao-portuguesa"
+        "fs-jose-martins",
+        "lamalonga-batismos-1862-1877"
       ]
     }
   ],
   "atualizacao": "28/12/2026",
-  "nota_privacidade": "A versão privada tem 71 pessoas. Novos colaterais sem idade histórica ou falecimento seguro não são publicados. Os nomes de pessoas potencialmente vivas já presentes na base pública são preservados apenas com parentesco, sem datas, cidades ou notas. A página de compartilhamento anonimiza esses nomes."
+  "nota_privacidade": "A versão privada tem 76 pessoas. Novos colaterais sem idade histórica ou falecimento seguro não são publicados. Os nomes de pessoas potencialmente vivas já presentes na base pública são preservados apenas com parentesco, sem datas, cidades ou notas. A página de compartilhamento anonimiza esses nomes."
 }
