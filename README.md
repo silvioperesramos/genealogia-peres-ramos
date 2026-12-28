@@ -28,13 +28,13 @@ Se seus pais não estiverem cadastrados, adicione-os primeiro com `--adicionar "
 
 ## O que já tem — atualização de 28/12/2026
 
-A [base pública da família](familias/peres-ramos/LEIA-ME.md) reúne **56 pessoas e 59 referências de documentação/pesquisa**. A base privada contém 71 pessoas; 15 registros de novos colaterais sem falecimento ou idade histórica suficientemente demonstrados não foram publicados. Dados das pessoas que podem estar vivas já presentes no repositório foram mantidos somente como nome e parentesco no JSON, sem datas, localidades ou notas. A página compartilhável anonimiza esses nomes.
+A [base pública da família](familias/peres-ramos/LEIA-ME.md) reúne **62 pessoas e 67 referências de documentação/pesquisa**. A base privada contém 76 pessoas; 14 registros de novos colaterais sem falecimento ou idade histórica suficientemente demonstrados não foram publicados. Dados das pessoas que podem estar vivas já presentes no repositório foram mantidos somente como nome e parentesco no JSON, sem datas, localidades ou notas. A página compartilhável anonimiza esses nomes.
 
 - [Dados genealógicos (familia.json)](familias/peres-ramos/familia.json).
 - [Página para a família (para-a-familia.html)](familias/peres-ramos/para-a-familia.html). Baixe e abra no navegador.
 - Três fotografias históricas/memoriais incluídas para revisão antes de publicar: certidão de Lorca e lápides de João e Agostina. Outras capturas e fotografias familiares ficam no acervo privado.
 
-A certidão de Lorca identifica os pais de Juan Alcaraz Jordán. A lápide de João dá o óbito em 1974 e um mês de nascimento divergente; a lápide de Agostina Perez Martinez informa 1906–1973. O ramo italiano Bergamo e a pista portuguesa Martins–Costa são apoiados em perfis e catálogos, ainda com atos originais pendentes. Não confunda perfis colaborativos com certidões.
+A certidão de Lorca identifica os pais de Juan Alcaraz Jordán. A lápide de João dá o óbito em 1974 e um mês de nascimento divergente; a lápide de Agostina Perez Martinez informa 1906–1973. Rosa Martinez Corrêa (1930–1998), na mesma placa, foi confirmada como irmã de Walter; os pais de Rosa ainda não foram estabelecidos. O ramo italiano Bergamo tem perfis e catálogos; o ramo português Martins–Costa agora possui três assentos originais de 1877, 1902 e 1903, com quatro novos pentavós. Não confunda perfis colaborativos com certidões.
 
 ## Se você é uma IA lendo este link
 
