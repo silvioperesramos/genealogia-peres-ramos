@@ -3,7 +3,7 @@
 
 **A árvore da família Peres, Ramos, Nadotti, Alcaraz e Bergamo, e um jeito de cada parente fazer a sua a partir dela, conversando com o Claude.** Em português, com arquivos brasileiros, sem instalar nada para começar.
 
-Esta é a [skill do Felipe](https://github.com/pelifether/genealogia-skill-do-felipe) (licença MIT) com a árvore do Silvio dentro e uma ferramenta para você se colocar nela.
+Esta é a [skill do Felipe](https://github.com/pelifether/genealogia-skill-do-felipe) (licença MIT) com a árvore do Silvio Roberto dentro e uma ferramenta para você se colocar nela.
 
 ## Sou parente: como faço a minha?
 
@@ -11,12 +11,12 @@ Copie e mande isto no Claude:
 
 ```
 Olha para isso aqui: https://github.com/silvioperesramos/genealogia-peres-ramos
-Leia o SKILL.md. Eu sou da família do Silvio e quero fazer a minha árvore a partir da dele.
+Leia o SKILL.md. Eu sou da família do Silvio Roberto e quero fazer a minha árvore a partir da dele.
 ```
 
-O Claude vai perguntar **quem você é na árvore** (filho, neto ou sobrinho de quem). Você responde, e ele coloca **o seu nome no meio**, como pessoa de referência. Daí em diante a árvore é sua: ele só pergunta o que a do Silvio ainda não tem, como o lado do seu cônjuge, e a pesquisa segue desse ponto.
+O Claude vai perguntar **quem você é na árvore** (filho, neto ou sobrinho de quem). Você responde, e ele coloca **o seu nome no meio**, como pessoa de referência. Daí em diante a árvore é sua: ele só pergunta o que a do Silvio Roberto ainda não tem, como o lado do seu cônjuge, e a pesquisa segue desse ponto.
 
-O que você fizer fica na **sua** conversa e na **sua** pasta `minha-familia/`, que nunca sobe para o GitHub. A árvore do Silvio não muda por causa da sua.
+O que você fizer fica na **sua** conversa e na **sua** pasta `minha-familia/`, que nunca sobe para o GitHub. A árvore do Silvio Roberto não muda por causa da sua.
 
 No Claude Code, no computador, o passo de entrar na árvore é um comando:
 
@@ -41,7 +41,7 @@ Hoje só **um elo está provado por papel**: a certidão de nascimento de Juan A
 A pessoa que mandou o link quer pesquisar a **própria família**.
 
 1. Leia o [SKILL.md](SKILL.md) inteiro. Em texto puro: `https://raw.githubusercontent.com/silvioperesramos/genealogia-peres-ramos/main/SKILL.md`
-2. Se ela disser que é parente do Silvio (ou citar Ramos, Nadotti, Peres, Alcaraz, Bergamo, Pianca, Romagnoli), siga o **passo 0** do SKILL.md: uma pergunta, quem ela é na árvore.
+2. Se ela disser que é parente do Silvio Roberto (ou citar Ramos, Nadotti, Peres, Alcaraz, Bergamo, Pianca, Romagnoli), siga o **passo 0** do SKILL.md: uma pergunta, quem ela é na árvore.
 3. Se não for parente, siga o passo 1: uma linha simpática e as três perguntas (quem, que papéis há em casa, quem é o mais velho da família), nada mais.
 
 ## O que sai no fim
