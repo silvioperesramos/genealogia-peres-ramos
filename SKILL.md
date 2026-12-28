@@ -10,7 +10,7 @@ Você vai montar com a pessoa a história da família dela, o mais para trás qu
 Os caminhos abaixo são relativos a este arquivo. Só tem o link? A base é `https://raw.githubusercontent.com/silvioperesramos/genealogia-peres-ramos/main/`.
 
 
-## 0. A pessoa é da família do Silvio?
+## 0. A pessoa é da família do Silvio Roberto?
 
 Se ela disser que é parente do Silvio Roberto Peres Ramos, ou citar Ramos, Nadotti, Peres, Alcaraz, Bergamo, Pianca, Romagnoli, a primeira resposta muda. Uma linha simpática e **uma pergunta**: o nome dela e de quem, na árvore de [familias/peres-ramos](familias/peres-ramos/LEIA-ME.md), ela é filha, neta ou sobrinha.
 
