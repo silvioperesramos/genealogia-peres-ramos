@@ -968,66 +968,85 @@
       "id": "antonio-anibal",
       "nome": "António Aníbal",
       "sexo": "M",
-      "resumo": "Natural e batizado em Meles; jornaleiro, residente em Meles em 1877. Casado em Arcas segundo batismo da filha. Pais: Francisco António da Costa e Valentina Maria. Datas de nascimento/óbito e atos próprios pendentes.",
+      "resumo": "Batizado em 20/06/1849 em Meles. Casou solteiro, aos 26 anos, com Bárbara em Arcas. Jornaleiro residente em Meles em 1877. O batismo indica Francisco António (aparentemente da Fonte) e Valentina Roza; o batismo da filha em 1877 registra Francisco António da Costa e Valentina Maria. Casamento dos pais localizado em 1848 e provável irmão José Manoel em 1850. Identificação de António fortemente corroborada por nome, idade e local; grafias divergentes preservadas. Óbito pendente.",
       "perfil_familysearch": "PM2K-69J",
       "conjuges": [
         "barbara-santos"
       ],
       "nasc": {
-        "texto": "Natural de Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal (assento de batismo da filha; data desconhecida).",
+        "texto": "Nasceu em 09/06/1849 em Meles; identificação fortemente corroborada pelo casamento.",
         "cidade": "Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal",
         "docs": [
-          "meles-batismo-guilhermina-1877"
-        ]
+          "meles-batismo-antonio-anibal-1849",
+          "arcas-casamento-anibal-santos-1876"
+        ],
+        "ano": 1849
       },
       "pai": "francisco-antonio-da-costa",
       "mae": "valentina-maria",
       "ligacao_pai": {
         "nivel": "provado",
-        "porque": "Avô identificado no batismo original de Guilhermina.",
+        "porque": "O batismo de António e o da filha identificam os pais, corroborados pelo casamento de 1848; manter divergências de grafia.",
         "docs": [
-          "meles-batismo-guilhermina-1877"
-        ]
+          "meles-batismo-antonio-anibal-1849",
+          "meles-batismo-guilhermina-1877",
+          "amendoeira-casamento-francisco-valentina-1848",
+          "meles-batismo-jose-manoel-1850"
+        ],
+        "contra": "Costa (1877) / provável Fonte (1849)"
       },
       "ligacao_mae": {
         "nivel": "provado",
-        "porque": "Avó identificada no batismo original de Guilhermina.",
+        "porque": "O batismo de António e o da filha identificam os pais, corroborados pelo casamento de 1848; manter divergências de grafia.",
         "docs": [
-          "meles-batismo-guilhermina-1877"
-        ]
+          "meles-batismo-antonio-anibal-1849",
+          "meles-batismo-guilhermina-1877",
+          "amendoeira-casamento-francisco-valentina-1848",
+          "meles-batismo-jose-manoel-1850"
+        ],
+        "contra": "Maria (1877) / Roza (1848–1850)"
       },
       "fatos": [
         {
-          "texto": "Casaram-se na freguesia de Arcas, antes de junho de 1877; data exata desconhecida.",
+          "ano": 1849,
+          "texto": "Batizado em Meles em 20/06/1849.",
           "docs": [
-            "meles-batismo-guilhermina-1877"
+            "meles-batismo-antonio-anibal-1849"
           ]
         },
         {
-          "texto": "Jornaleiro(a), residente em Meles em 1877.",
+          "ano": 1876,
+          "texto": "Casou com Bárbara em Arcas em 18/01/1876, aos 26 anos.",
+          "docs": [
+            "arcas-casamento-anibal-santos-1876"
+          ]
+        },
+        {
+          "ano": 1877,
+          "texto": "Jornaleiro, residente em Meles.",
           "docs": [
             "meles-batismo-guilhermina-1877"
-          ],
-          "ano": 1877
+          ]
         }
       ],
       "duvidas": [
-        "Buscar casamento em Arcas e assentos próprios de nascimento e óbito."
+        "Conferir as grafias dos pais, os registros do provável irmão e localizar óbito."
       ]
     },
     {
       "id": "barbara-santos",
       "nome": "Bárbara dos Santos",
       "sexo": "F",
-      "resumo": "Natural de Nozelos, freguesia de Arcas, onde casou; jornaleira, residente em Meles. Pais José Joaquim e Doroteia de Jesus, de Nozelos. Batismo e casamento da filha concordam; referência divergente a Maria de Jesus no batismo do neto não substitui Bárbara. Datas e atos próprios ainda pendentes.",
+      "resumo": "Natural de Nozelos, freguesia de Arcas, conforme batismo da filha em 1877; casou solteira aos 22 anos em 18/01/1876. Nascimento estimado em 1853–1854, sem assento individual. Pais José Joaquim e Doroteia de Jesus, de Nozelos, nomeados no batismo de Guilhermina. Jornaleira residente em Meles em 1877. A referência divergente a Maria de Jesus no batismo do neto não demonstra novo casamento. Óbito pendente.",
       "perfil_familysearch": "GS6H-756",
       "conjuges": [
         "antonio-anibal"
       ],
       "nasc": {
-        "texto": "Natural de Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal (assento de batismo da filha; data desconhecida).",
+        "texto": "Nascimento estimado em 1853–1854 (22 anos no casamento de 18/01/1876). Natural de Nozelos, segundo o batismo de Guilhermina.",
         "cidade": "Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal",
         "docs": [
+          "arcas-casamento-anibal-santos-1876",
           "meles-batismo-guilhermina-1877"
         ]
       },
@@ -1049,21 +1068,22 @@
       },
       "fatos": [
         {
-          "texto": "Casaram-se na freguesia de Arcas, antes de junho de 1877; data exata desconhecida.",
+          "ano": 1876,
+          "texto": "Casou com António Aníbal em Arcas em 18/01/1876, aos 22 anos.",
           "docs": [
-            "meles-batismo-guilhermina-1877"
+            "arcas-casamento-anibal-santos-1876"
           ]
         },
         {
-          "texto": "Jornaleiro(a), residente em Meles em 1877.",
+          "ano": 1877,
+          "texto": "Jornaleira, residente em Meles.",
           "docs": [
             "meles-batismo-guilhermina-1877"
-          ],
-          "ano": 1877
+          ]
         }
       ],
       "duvidas": [
-        "Buscar casamento em Arcas e assentos próprios de nascimento e óbito."
+        "Localizar batismo em Nozelos/Arcas c. 1853–1854 e óbito; investigar divergência Maria de Jesus em 1903."
       ]
     },
     {
@@ -1851,45 +1871,117 @@
     },
     {
       "id": "francisco-antonio-da-costa",
-      "nome": "Francisco António da Costa",
+      "nome": "Francisco António",
       "sexo": "M",
-      "resumo": "Pai de António Aníbal. Identificado no batismo original da neta Guilhermina, de 1877. Local associado: Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal; não há data nem ato de nascimento/óbito. Grafia manuscrita preliminar.",
+      "resumo": "Pai de António Aníbal. Natural de Meles conforme batismos de 1849 e 1850; casamento em Amendoeira em 1848. O batismo da neta Guilhermina (1877) registra Francisco António da Costa e o batismo do filho (1849) parece dizer da Fonte. Manter identificador e variantes; não duplicar a pessoa. O batismo do provável filho José Manoel parece indicar mãe chamada Perpétua, de Amendoeira, e pai incógnito; hipótese a confirmar. Data de nascimento e óbito pendentes.",
       "fatos": [
         {
-          "texto": "Referenciado como avô/avó de Guilhermina, de Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal.",
+          "ano": 1848,
+          "texto": "Casaram-se em São Nicolau de Amendoeira em 12/01/1848.",
+          "docs": [
+            "amendoeira-casamento-francisco-valentina-1848"
+          ]
+        },
+        {
+          "ano": 1849,
+          "texto": "Identificados como pais de António no batismo de 1849.",
+          "docs": [
+            "meles-batismo-antonio-anibal-1849"
+          ]
+        },
+        {
+          "ano": 1850,
+          "texto": "Prováveis pais de José Manoel, batizado em 1850.",
+          "docs": [
+            "meles-batismo-jose-manoel-1850"
+          ]
+        },
+        {
+          "ano": 1877,
+          "texto": "Identificados como avós de Guilhermina; grafias divergentes preservadas.",
           "docs": [
             "meles-batismo-guilhermina-1877"
-          ],
-          "ano": 1877
+          ]
         }
       ],
       "conjuges": [
         "valentina-maria"
+      ],
+      "nasc": {
+        "texto": "Natural de Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal (atos de 1848–1850); data de nascimento não localizada.",
+        "cidade": "Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal",
+        "docs": [
+          "meles-batismo-antonio-anibal-1849",
+          "amendoeira-casamento-francisco-valentina-1848",
+          "meles-batismo-jose-manoel-1850"
+        ]
+      },
+      "duvidas": [
+        "Localizar batismo próprio, anteriores a 1848, em Meles/Amendoeira; conferir a pista dos avós de José Manoel.",
+        "Triagem visual parcial de 30/12/2026: Meles, volume 1803–1859, imagens 22–56 (c. 1816–1829; 35 imagens no total, incluindo a imagem 44 já consultada). As imagens 47–48 aparentam duplicação; 41–42 e partes de outras folhas estão muito deterioradas ou contêm notas administrativas. Não localizado batismo seguramente atribuível a Francisco António ou Valentina Rosa. Alguns Francisco, incluindo Francisco Xavier, aparecem com filiação legítima, sem correspondência com a pista de Perpétua. Em Amendoeira, permanece a triagem anterior: volume 1771–1826, imagens 122–130 (c. 1821–1825), e volume 1827–1860, imagens 3–9 (c. 1827–1832). A imagem 131 foi aberta, mas o visualizador exibiu “Sem pré-visualização disponível”; não foi examinada. As imagens manchadas ou de difícil leitura exigem releitura. Esta triagem não exclui pessoas nem datas.",
+        "Nova rodada em 30/12/2026: identificados livros de óbitos catalogados em Ala (1794–1859, 1861–1865, 1862–1880, 1881–1882, 1883–1892) e Amendoeira (1770–1852, 1853–1859 e volumes posteriores). A descrição oficial indexada do livro de Meles de 1898 (PT/ADBGC/PRQ/MCD01/003/00015, 7 ficheiros) confirma a classificação sob Ala. O Digitarq ficou em carregamento e devolveu HTTP 429; a coleção alternativa do FamilySearch exigiu verificação humana. Buscas nominais públicas não revelaram correspondência segura. Nenhuma imagem nova foi efetivamente lida nesta rodada; a cobertura da edição anterior permanece. Nenhuma filiação ou óbito novo confirmado.",
+        "Priorizar os óbitos em Ala a partir de 1848, especialmente 1862–1880, depois 1881–1892 e volumes anuais, verificando se os atos são de Meles. Conferir os óbitos de Amendoeira (1770–1852, 1853–1859 e posteriores) para Perpétua/Maria de Nazária, e buscar outros filhos do casal em Meles, imagens 101–116 (após o batismo de José Manoel; verificar a cronologia), e Amendoeira, volume 1848–1868. Usar a coleção alternativa do FamilySearch se acessível. Em Meles, prosseguir pelas imagens 21 e anteriores (especialmente 1803–1816) e 57 e seguintes, até antes de 1848; reler folhas deterioradas. Em Amendoeira, retomar pela imagem 121 e anteriores, e 131–133 do primeiro volume assim que o visualizador disponibilizar as imagens; rever 3–9 e seguir da 10 no segundo volume. Buscar Francisco (sem sobrenome ou António), filho de Perpétua ou de pais incógnitos; Valentina, Roza/Rosa ou Valentina Roza, filha de Maria de Nazária ou de pai incógnito. Considerar igualmente os óbitos do casal e das possíveis mães, e os batismos e casamentos de outros filhos, para confrontar a filiação. O intervalo inicial é hipótese de trabalho, não idade documentada."
       ]
     },
     {
       "id": "valentina-maria",
-      "nome": "Valentina Maria",
+      "nome": "Valentina Rosa",
       "sexo": "F",
-      "resumo": "Mãe de António Aníbal. Identificado no batismo original da neta Guilhermina, de 1877. Local associado: Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal; não há data nem ato de nascimento/óbito. Grafia manuscrita preliminar.",
+      "resumo": "Mãe de António Aníbal. Natural de Amendoeira segundo casamento de 1848 e batismos de 1849 e 1850. O batismo de Guilhermina (1877) a nomeia Valentina Maria e a associa a Meles. Valentina Rosa (Roza) é a grafia dos atos mais próximos do casal; manter a divergência e o mesmo identificador. O batismo do provável filho José Manoel parece citar Maria de Nazária, de Amendoeira, como sua mãe; pai incógnito. Hipótese ainda não comprovada. Nascimento e óbito sem datas.",
       "fatos": [
         {
-          "texto": "Referenciado como avô/avó de Guilhermina, de Meles, Ala, Macedo de Cavaleiros, Bragança, Portugal.",
+          "ano": 1848,
+          "texto": "Casaram-se em São Nicolau de Amendoeira em 12/01/1848.",
+          "docs": [
+            "amendoeira-casamento-francisco-valentina-1848"
+          ]
+        },
+        {
+          "ano": 1849,
+          "texto": "Identificados como pais de António no batismo de 1849.",
+          "docs": [
+            "meles-batismo-antonio-anibal-1849"
+          ]
+        },
+        {
+          "ano": 1850,
+          "texto": "Prováveis pais de José Manoel, batizado em 1850.",
+          "docs": [
+            "meles-batismo-jose-manoel-1850"
+          ]
+        },
+        {
+          "ano": 1877,
+          "texto": "Identificados como avós de Guilhermina; grafias divergentes preservadas.",
           "docs": [
             "meles-batismo-guilhermina-1877"
-          ],
-          "ano": 1877
+          ]
         }
       ],
       "conjuges": [
         "francisco-antonio-da-costa"
+      ],
+      "nasc": {
+        "texto": "Natural de Amendoeira, Macedo de Cavaleiros, Bragança, Portugal (atos de 1848–1850); data de nascimento não localizada.",
+        "cidade": "Amendoeira, Macedo de Cavaleiros, Bragança, Portugal",
+        "docs": [
+          "meles-batismo-antonio-anibal-1849",
+          "amendoeira-casamento-francisco-valentina-1848",
+          "meles-batismo-jose-manoel-1850"
+        ]
+      },
+      "duvidas": [
+        "Localizar batismo próprio, anteriores a 1848, em Meles/Amendoeira; conferir a pista dos avós de José Manoel.",
+        "Triagem visual parcial de 30/12/2026: Meles, volume 1803–1859, imagens 22–56 (c. 1816–1829; 35 imagens no total, incluindo a imagem 44 já consultada). As imagens 47–48 aparentam duplicação; 41–42 e partes de outras folhas estão muito deterioradas ou contêm notas administrativas. Não localizado batismo seguramente atribuível a Francisco António ou Valentina Rosa. Alguns Francisco, incluindo Francisco Xavier, aparecem com filiação legítima, sem correspondência com a pista de Perpétua. Em Amendoeira, permanece a triagem anterior: volume 1771–1826, imagens 122–130 (c. 1821–1825), e volume 1827–1860, imagens 3–9 (c. 1827–1832). A imagem 131 foi aberta, mas o visualizador exibiu “Sem pré-visualização disponível”; não foi examinada. As imagens manchadas ou de difícil leitura exigem releitura. Esta triagem não exclui pessoas nem datas.",
+        "Nova rodada em 30/12/2026: identificados livros de óbitos catalogados em Ala (1794–1859, 1861–1865, 1862–1880, 1881–1882, 1883–1892) e Amendoeira (1770–1852, 1853–1859 e volumes posteriores). A descrição oficial indexada do livro de Meles de 1898 (PT/ADBGC/PRQ/MCD01/003/00015, 7 ficheiros) confirma a classificação sob Ala. O Digitarq ficou em carregamento e devolveu HTTP 429; a coleção alternativa do FamilySearch exigiu verificação humana. Buscas nominais públicas não revelaram correspondência segura. Nenhuma imagem nova foi efetivamente lida nesta rodada; a cobertura da edição anterior permanece. Nenhuma filiação ou óbito novo confirmado.",
+        "Priorizar os óbitos em Ala a partir de 1848, especialmente 1862–1880, depois 1881–1892 e volumes anuais, verificando se os atos são de Meles. Conferir os óbitos de Amendoeira (1770–1852, 1853–1859 e posteriores) para Perpétua/Maria de Nazária, e buscar outros filhos do casal em Meles, imagens 101–116 (após o batismo de José Manoel; verificar a cronologia), e Amendoeira, volume 1848–1868. Usar a coleção alternativa do FamilySearch se acessível. Em Meles, prosseguir pelas imagens 21 e anteriores (especialmente 1803–1816) e 57 e seguintes, até antes de 1848; reler folhas deterioradas. Em Amendoeira, retomar pela imagem 121 e anteriores, e 131–133 do primeiro volume assim que o visualizador disponibilizar as imagens; rever 3–9 e seguir da 10 no segundo volume. Buscar Francisco (sem sobrenome ou António), filho de Perpétua ou de pais incógnitos; Valentina, Roza/Rosa ou Valentina Roza, filha de Maria de Nazária ou de pai incógnito. Considerar igualmente os óbitos do casal e das possíveis mães, e os batismos e casamentos de outros filhos, para confrontar a filiação. O intervalo inicial é hipótese de trabalho, não idade documentada."
       ]
     },
     {
       "id": "jose-joaquim-nozelos",
       "nome": "José Joaquim",
       "sexo": "M",
-      "resumo": "Pai de Bárbara dos Santos. Identificado no batismo original da neta Guilhermina, de 1877. Local associado: Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal; não há data nem ato de nascimento/óbito. Grafia manuscrita preliminar.",
+      "resumo": "Pai de Bárbara dos Santos, identificado no batismo de Guilhermina, assento n.º 12, 1877; de Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal. Local associado pelo registro, não necessariamente nascimento. Grafia manuscrita preliminar. Datas, pais e atos próprios ainda pendentes. O casamento da filha em 18/01/1876 em Arcas foi localizado; buscar atos próprios dos pais a partir da idade da filha (22 anos).",
       "fatos": [
         {
           "texto": "Referenciado como avô/avó de Guilhermina, de Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal.",
@@ -1907,7 +1999,7 @@
       "id": "doroteia-de-jesus",
       "nome": "Doroteia de Jesus",
       "sexo": "F",
-      "resumo": "Mãe de Bárbara dos Santos. Identificado no batismo original da neta Guilhermina, de 1877. Local associado: Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal; não há data nem ato de nascimento/óbito. Grafia manuscrita preliminar.",
+      "resumo": "Mãe de Bárbara dos Santos, identificado no batismo de Guilhermina, assento n.º 12, 1877; de Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal. Local associado pelo registro, não necessariamente nascimento. Grafia manuscrita preliminar. Datas, pais e atos próprios ainda pendentes. O casamento da filha em 18/01/1876 em Arcas foi localizado; buscar atos próprios dos pais a partir da idade da filha (22 anos).",
       "fatos": [
         {
           "texto": "Referenciado como avô/avó de Guilhermina, de Nozelos, Arcas, Macedo de Cavaleiros, Bragança, Portugal.",
@@ -2434,7 +2526,7 @@
       "titulo": "Meles — paróquia de São Pedro",
       "onde": "Macedo de Cavaleiros, Bragança",
       "lido": "só índice",
-      "explicacao": "Catálogo Tombo identifica a paróquia de São Pedro de Meles. A relação pública consultada não lista casamentos do fim do século XIX; recuperar a data exata pelo batismo dos filhos e consultar custódia do registro mais recente. Revisão: registros do século XIX estão incluídos no fundo de Ala MCD01; assentos de Guilhermina localizados. A lacuna na listagem de Meles foi superada consultando o fundo de Ala, não indica ausência de acervo.",
+      "explicacao": "Catálogo Tombo identifica a paróquia de São Pedro de Meles. A relação pública consultada não lista casamentos do fim do século XIX; recuperar a data exata pelo batismo dos filhos e consultar custódia do registro mais recente. Revisão: registros do século XIX estão incluídos no fundo de Ala MCD01; assentos de Guilhermina localizados. A listagem de Meles não apresenta óbitos do século XIX; pesquisar Ala e as localidades de residência. A lacuna na listagem de Meles foi superada consultando o fundo de Ala, não indica ausência de acervo.",
       "credito": "Acervo familiar ou fonte indicada",
       "link": "https://tombo.pt/f/mcd41"
     },
@@ -2698,7 +2790,7 @@
       "titulo": "Ala — livros paroquiais que incluem Meles (MCD01)",
       "onde": "Arquivo Distrital de Bragança",
       "lido": "só índice",
-      "explicacao": "Os registros de Meles após 1859 aparecem catalogados sob Ala, PT/ADBGC/PRQ/MCD01. Localizados os assentos de 1877 e 1902, apesar da lacuna aparente no catálogo de Meles. Para pesquisar os pais de Guilhermina, usar também a freguesia de Arcas (Nozelos), onde o batismo declara que se casaram. Catálogo serve para encontrar livros, não prova filiações por si.",
+      "explicacao": "Os registros de Meles após 1859 aparecem catalogados sob Ala, PT/ADBGC/PRQ/MCD01. Localizados os assentos de 1877 e 1902, apesar da lacuna aparente no catálogo de Meles. Para pesquisar os pais de Guilhermina, usar também a freguesia de Arcas (Nozelos), onde o batismo declara que se casaram. A descrição de óbitos de Meles de 1898 na unidade PT/ADBGC/PRQ/MCD01/003/00015 confirma a identificação do acervo sob Ala; livros de óbitos do século XIX localizados no catálogo. Catálogo serve para encontrar livros, não prova filiações por si. Não determina em que livro está cada óbito.",
       "credito": "Fonte indicada",
       "link": "https://tombo.pt/f/mcd01",
       "pessoas": [
@@ -2718,6 +2810,177 @@
       "pessoas": [
         "antonio-anibal",
         "barbara-santos"
+      ]
+    },
+    {
+      "id": "arcas-casamento-anibal-santos-1876",
+      "titulo": "Casamento de António Aníbal e Bárbara dos Santos — Arcas, n.º 1 (1876)",
+      "onde": "Arquivo Distrital de Bragança — Arcas",
+      "lido": "imagem",
+      "explicacao": "Assento n.º 1, imagem 3, livro de 1876, ficheiro PT-ADBGC-PRQ-MCD03-002-00017_m0003.jpg, cota PT/ADBGC/PRQ/MCD03/002/00017. Casaram-se na igreja paroquial de Arcas, em 18/01/1876. António Aníbal, solteiro, 26 anos, natural, batizado e residente em Meles (Ala); Bárbara dos Santos, solteira, 22 anos, natural e residente na freguesia de Arcas. A naturalidade específica de Nozelos é nomeada no batismo de Guilhermina em 1877. Leitura preliminar. A idade sugere nascimento de António em 1849–1850, e de Bárbara em 1853–1854. O batismo próprio de António foi encontrado; o de Bárbara permanece pendente.",
+      "credito": "Arquivo Distrital de Bragança — Digitarq",
+      "link": "https://digitarq.arquivos.pt/fileViewer/9faf2db1304741f1ae0dcb4e4f611d23?isRepresentation=false&selectedFile=38032753&fileType=IMAGE",
+      "pessoas": [
+        "antonio-anibal",
+        "barbara-santos"
+      ]
+    },
+    {
+      "id": "meles-batismo-antonio-anibal-1849",
+      "titulo": "Batismo de António Aníbal — Meles (1849)",
+      "onde": "Arquivo Nacional da Torre do Tombo — Meles",
+      "lido": "imagem",
+      "explicacao": "Livro 1803–1859, imagem 97 (parte inferior esquerda e continuação na direita), PT-ADLSB-PRQ-PMCD41-1-B1_m0097.jpg, cota PT/TT/PRQ/PMCD41/1/B1. António Aníbal nasceu em 09/06/1849; batizado em 20/06/1849 na freguesia de São Pedro de Meles. Filho de Francisco António (sobrenome parece da Fonte), natural de Meles, e Valentina Roza, natural de Amendoeira. O texto indica avós incógnitos. Nome, local e idade no casamento de 1876 são compatíveis. Identificação fortemente corroborada, mas há divergência onomástica: batismo de Guilhermina (1877) nomeia Francisco António da Costa e Valentina Maria. Preservar todas as grafias; não criar dois casais. Revisar a leitura da escrita manuscrita.",
+      "credito": "Arquivo Nacional da Torre do Tombo — Digitarq",
+      "link": "https://digitarq.arquivos.pt/fileViewer/776b7e8f9211419995d9c99c057ccf5a?isRepresentation=false&selectedFile=27397694&fileType=IMAGE",
+      "pessoas": [
+        "antonio-anibal",
+        "francisco-antonio-da-costa",
+        "valentina-maria"
+      ]
+    },
+    {
+      "id": "amendoeira-casamento-francisco-valentina-1848",
+      "titulo": "Casamento de Francisco António e Valentina Roza — Amendoeira (1848)",
+      "onde": "Arquivo Nacional da Torre do Tombo — Amendoeira",
+      "lido": "imagem",
+      "explicacao": "Imagem 27, página esquerda, PT-ADLSB-PRQ-PMCD02-2-C1_m0027.jpg; cota PT/TT/PRQ/PMCD02/2/C1. Casamento em 12/01/1848 em São Nicolau de Amendoeira; Francisco António, residente em Meles, e Valentina Roza, natural de Amendoeira. Nomes, lugares e data são coerentes com o batismo de António Aníbal de 1849. Leitura preliminar. O registro curto não identifica os pais dos nubentes. A identidade com os pais de António é fortemente corroborada, não uma confirmação independente dos avós.",
+      "credito": "Arquivo Nacional da Torre do Tombo — Digitarq",
+      "link": "https://digitarq.arquivos.pt/fileViewer/9c86a4cee81a40bf9e3fa490af459b48?isRepresentation=false&selectedFile=27389144&fileType=IMAGE",
+      "pessoas": [
+        "francisco-antonio-da-costa",
+        "valentina-maria"
+      ]
+    },
+    {
+      "id": "meles-batismo-jose-manoel-1850",
+      "titulo": "Batismo de José Manoel — Meles (1850): possível irmão de António",
+      "onde": "Arquivo Nacional da Torre do Tombo — Meles",
+      "lido": "imagem",
+      "explicacao": "Imagem 100, parte inferior esquerda, PT-ADLSB-PRQ-PMCD41-1-B1_m0100.jpg, cota PT/TT/PRQ/PMCD41/1/B1. José Manoel, nascido em 28/07/1850, batizado em 09/08/1850, filho legítimo de Francisco António e Valentina Roza, ele de Meles, ela de Amendoeira. A passagem dos avós parece citar Perpétua (de Amendoeira) do lado paterno e Maria de Nazária (de Amendoeira) do lado materno e indicar avôs incógnitos. Pista forte de irmão e de duas possíveis hexavós, ainda sem ligação segura. Tinta trespassada e divergência com o batismo de António (avós incógnitos). Conferir a paleografia, procurar os batismos dos pais e outros irmãos; não acrescentar ascendentes incertos como comprovados.",
+      "credito": "Arquivo Nacional da Torre do Tombo — Digitarq",
+      "link": "https://digitarq.arquivos.pt/fileViewer/776b7e8f9211419995d9c99c057ccf5a?isRepresentation=false&selectedFile=27397709&fileType=IMAGE",
+      "pessoas": [
+        "antonio-anibal",
+        "francisco-antonio-da-costa",
+        "valentina-maria"
+      ]
+    },
+    {
+      "id": "amendoeira-batismos-1771-1826",
+      "titulo": "Amendoeira — livro de batismos 1771–1826",
+      "onde": "Arquivo Distrital de Bragança — São Nicolau de Amendoeira",
+      "lido": "triagem parcial",
+      "explicacao": "PT/ADBGC/PRQ/MCD02/001/00002; 133 imagens. Triagem visual das imagens 122–130, c. 1821–1825, em 30/12/2026. Não identificado batismo de Valentina Rosa ou Francisco António. Consulta parcial de páginas manuscritas, algumas de leitura difícil; não prova ausência do assento. Imagem 131 tentada, mas visualizador sem pré-visualização disponível; não contada como lida. Retomar pelas imagens 121 e anteriores e 131–133.",
+      "credito": "Arquivo Distrital de Bragança — São Nicolau de Amendoeira — Digitarq",
+      "link": "https://digitarq.arquivos.pt/fileViewer/60f3849c689b404e972e22ecae4945b5?isRepresentation=false&selectedFile=38029748&fileType=IMAGE",
+      "pessoas": [
+        "francisco-antonio-da-costa",
+        "valentina-maria"
+      ]
+    },
+    {
+      "id": "amendoeira-batismos-1827-1860",
+      "titulo": "Amendoeira — livro de batismos 1827–1860",
+      "onde": "Arquivo Nacional da Torre do Tombo — São Nicolau de Amendoeira",
+      "lido": "triagem parcial",
+      "explicacao": "PT/TT/PRQ/PMCD02/1/B1; 80 imagens. Triagem visual das imagens 3–9, c. 1827–1832. Imagens assinaladas como páginas manchadas. Nenhum batismo identificado de modo seguro. Consulta parcial; releitura integral necessária. Não é prova de filiação nem de ausência do assento.",
+      "credito": "Arquivo Nacional da Torre do Tombo — São Nicolau de Amendoeira — Digitarq",
+      "link": "https://digitarq.arquivos.pt/fileViewer/98a8b8e7f0e943ec83b121893afe5287?isRepresentation=false&selectedFile=27389269&fileType=IMAGE",
+      "pessoas": [
+        "francisco-antonio-da-costa",
+        "valentina-maria"
+      ]
+    },
+    {
+      "id": "meles-batismos-1803-1859",
+      "titulo": "Meles — livro de batismos 1803–1859",
+      "onde": "Arquivo Nacional da Torre do Tombo — São Pedro de Meles",
+      "lido": "triagem parcial",
+      "explicacao": "PT/TT/PRQ/PMCD41/1/B1; 116 imagens. Triagem visual das imagens 22–56 (c. 1816–1829), em 30/12/2026, incluindo imagem 44 consultada anteriormente. Alguns Francisco, incluindo Francisco Xavier, não correspondem de modo seguro à pista de Perpétua. Nenhum batismo atribuído com segurança a Francisco António. Imagens 47–48 aparentemente duplicadas; 41–42 e partes de outras folhas deterioradas ou com notas administrativas. Triagem parcial, não exclusão definitiva. Prosseguir pelas imagens 21 e anteriores e 57 e seguintes, até 1848.",
+      "credito": "Arquivo Nacional da Torre do Tombo — São Pedro de Meles — Digitarq",
+      "link": "https://digitarq.arquivos.pt/fileViewer/776b7e8f9211419995d9c99c057ccf5a?isRepresentation=false&selectedFile=27397653&fileType=IMAGE",
+      "pessoas": [
+        "francisco-antonio-da-costa",
+        "valentina-maria"
+      ]
+    },
+    {
+      "id": "ala-obitos-1794-1859",
+      "titulo": "Ala — livro de óbitos 1794–1859",
+      "onde": "Torre do Tombo — Ala",
+      "lido": "catálogo localizado — assento não lido",
+      "explicacao": "Localizado no catálogo Tombo.pt, fundo paroquial de Ala. Pode conter atos relevantes para Meles; é necessário verificar o conteúdo das imagens, especialmente a partir de 1848. Catálogo localizado; imagens não examinadas nesta rodada. Não é prova de óbito.",
+      "credito": "Torre do Tombo — Ala — catálogo",
+      "link": "https://digitarq.arquivos.pt/fileViewer/315c90eecbbd41dea09211b134531e02?isRepresentation=false",
+      "pessoas": [
+        "francisco-antonio-da-costa",
+        "valentina-maria"
+      ]
+    },
+    {
+      "id": "ala-obitos-1862-1880",
+      "titulo": "Ala — livro de óbitos 1862–1880",
+      "onde": "Arquivo Distrital de Bragança — Ala",
+      "lido": "catálogo localizado — assento não lido",
+      "explicacao": "Livro localizado no catálogo Tombo.pt. Prioridade para Francisco António e Valentina Rosa, identificados como pais em 1849–1850. Para confirmar filiação, verificar nome, naturalidade, cônjuge, idade e menção aos pais. Visualizador respondeu HTTP 429 em 30/12/2026. Não foi possível confirmar o conteúdo das imagens nem se este livro cobre Meles; nenhum óbito identificado.",
+      "credito": "Arquivo Distrital de Bragança — Ala — catálogo",
+      "link": "https://digitarq.arquivos.pt/fileViewer/19573b8d43524751b5f2245ecfd70a4c?isRepresentation=false",
+      "pessoas": [
+        "francisco-antonio-da-costa",
+        "valentina-maria"
+      ]
+    },
+    {
+      "id": "ala-obitos-1883-1892",
+      "titulo": "Ala — livro de óbitos 1883–1892",
+      "onde": "Arquivo Distrital de Bragança — Ala",
+      "lido": "catálogo localizado — assento não lido",
+      "explicacao": "Volume localizado no catálogo Tombo.pt. Procurar os falecimentos dos pentavós após 1880; o catálogo indica também um livro de 1881–1882. Catálogo localizado; imagens não examinadas. A presença de Meles neste volume precisa de confirmação.",
+      "credito": "Arquivo Distrital de Bragança — Ala — catálogo",
+      "link": "https://digitarq.arquivos.pt/fileViewer/b309d4077f674ed69284d91307d64b8a?isRepresentation=false",
+      "pessoas": [
+        "francisco-antonio-da-costa",
+        "valentina-maria"
+      ]
+    },
+    {
+      "id": "meles-obitos-1898",
+      "titulo": "Meles — livro de óbitos de 1898, catalogado em Ala",
+      "onde": "Arquivo Distrital de Bragança — fundo Ala, MCD01",
+      "lido": "catálogo localizado — assento não lido",
+      "explicacao": "A descrição oficial indexada pelo Digitarq identifica a unidade PT/ADBGC/PRQ/MCD01/003/00015, cota cx2, com 7 ficheiros e registros de Meles de 1898. Prova que o acervo de óbitos de Meles também está catalogado sob Ala. Verificada a descrição de catálogo indexada, não os assentos nem os óbitos dos pentavós.",
+      "credito": "Arquivo Distrital de Bragança — fundo Ala, MCD01 — catálogo",
+      "link": "https://digitarq.arquivos.pt/documentDetails/5bccc158d1a648db88448bcdd9f21a25",
+      "pessoas": [
+        "francisco-antonio-da-costa",
+        "valentina-maria"
+      ]
+    },
+    {
+      "id": "amendoeira-catalogo-obitos",
+      "titulo": "Amendoeira — catálogo de óbitos e batismos complementares",
+      "onde": "Arquivo Distrital de Bragança e Torre do Tombo — Amendoeira",
+      "lido": "catálogo localizado — assento não lido",
+      "explicacao": "Catálogo Tombo.pt identifica óbitos de 1770–1852 e 1853–1859, além de livros anuais posteriores a 1859. Há também volumes de batismos de 1766–1846 e 1773–1858 (acesso às imagens a confirmar) e volume de 1848–1868. Pistas para Perpétua e Maria de Nazária, e outros possíveis filhos de Francisco e Valentina. Catálogo, sem exame dos assentos de óbito. As grafias das possíveis hexavós continuam incertas.",
+      "credito": "Arquivo Distrital de Bragança e Torre do Tombo — Amendoeira — catálogo",
+      "link": "https://hades.tombo.pt/f/mcd02",
+      "pessoas": [
+        "francisco-antonio-da-costa",
+        "valentina-maria"
+      ]
+    },
+    {
+      "id": "fs-colecao-braganca",
+      "titulo": "FamilySearch — registros paroquiais católicos de Bragança",
+      "onde": "FamilySearch — Arquivo Distrital de Bragança",
+      "lido": "catálogo localizado — assento não lido",
+      "explicacao": "Coleção histórica 1976616, com batismos, casamentos e óbitos. Alternativa às imagens do Digitarq; procurar pelos nomes e variantes, restringindo Macedo de Cavaleiros, e percorrer os livros disponíveis. Catálogo localizado. A consulta do visualizador requereu verificação de segurança; nenhum novo assento individual consultado nesta rodada.",
+      "credito": "FamilySearch — Arquivo Distrital de Bragança — catálogo",
+      "link": "https://www.familysearch.org/en/search/collection/1976616",
+      "pessoas": [
+        "francisco-antonio-da-costa",
+        "valentina-maria"
       ]
     }
   ],
@@ -2784,10 +3047,11 @@
       ]
     },
     {
-      "titulo": "Martins e Costa: três assentos portugueses",
+      "titulo": "Martins e Costa: sete assentos portugueses (1848–1903)",
       "texto": [
         "O batismo de Guilhermina (Meles, 1877) e seu casamento com José Joaquim (1902) confirmam António Aníbal e Bárbara dos Santos. O batismo revela Francisco António da Costa, Valentina Maria, José Joaquim e Doroteia de Jesus, quatro novos pentavós.",
-        "O casal era natural de Meles e Lamalonga, respectivamente. O batismo do filho António José, de 1903, confirma a região e os avós paternos; nele consta Maria de Jesus como avó materna, divergindo de dois documentos diretos de Guilhermina. Bárbara dos Santos permanece a mãe documentada. Faltam o casamento dos tetravós em Arcas e atos próprios; a certidão de Justina ainda precisa ser localizada."
+        "O casal era natural de Meles e Lamalonga, respectivamente. O batismo do filho António José, de 1903, confirma a região e os avós paternos; nele consta Maria de Jesus como avó materna, divergindo de dois documentos diretos de Guilhermina. Bárbara dos Santos permanece a mãe documentada. O casamento dos tetravós em Arcas foi localizado; a certidão de Justina ainda precisa ser localizada.",
+        "Em 18/01/1876 António Aníbal (26 anos) casou com Bárbara dos Santos (22 anos) em Arcas. O batismo de António em Meles informa nascimento em 09/06/1849. Francisco António e Valentina Roza casaram-se em Amendoeira em 12/01/1848; seus nomes divergem dos que constam no batismo da neta em 1877. O batismo de José Manoel (1850) fornece duas possíveis hexavós: Perpétua e Maria de Nazária, nomes de leitura preliminar. Não ligados à árvore até confirmação."
       ],
       "pessoas": [
         "guilhermina",
@@ -2804,7 +3068,11 @@
         "meles-batismo-guilhermina-1877",
         "meles-casamento-martins-costa-1902",
         "lamalonga-batismo-antonio-jose-1903",
-        "ala-livros-meles"
+        "ala-livros-meles",
+        "arcas-casamento-anibal-santos-1876",
+        "meles-batismo-antonio-anibal-1849",
+        "amendoeira-casamento-francisco-valentina-1848",
+        "meles-batismo-jose-manoel-1850"
       ]
     }
   ],
@@ -2954,10 +3222,10 @@
     },
     {
       "titulo": "Martins–Costa: origem na região de Bragança",
-      "status": "Três assentos originais lidos — quatro novos pentavós",
-      "evidencia": "O batismo de Guilhermina (Meles, 1877) confirma António Aníbal, Bárbara dos Santos e os quatro avós Francisco António da Costa, Valentina Maria, José Joaquim e Doroteia de Jesus. Casamento em Meles (1902) confirma os pais de ambos. Batismo de António José (Lamalonga, 1903) confirma a origem do casal e os avós paternos; cita Maria de Jesus como avó materna, divergindo dos dois registros diretos de Guilhermina.",
-      "limite": "Prioridade ao próprio batismo e casamento: Bárbara mantém-se na linha direta. Maria de Jesus permanece divergência, sem nova ligação. Grafias e datas manuscritas sujeitas à revisão. Nascimento de José Joaquim em 1875, óbitos e a ligação documental a Justina ainda requerem atos individuais. Leitura preliminar do livro de Lamalonga sem correspondência segura do batismo dele.",
-      "proximo": "Casamento de António Aníbal e Bárbara em Arcas antes de junho de 1877; batismos de ambos em Meles/Ala e Nozelos/Arcas; buscar atos dos quatro avós e certidão de Justina no Brasil. Revisar datas e grafias dos três assentos.",
+      "status": "Sete assentos originais lidos — dois nomes de possíveis hexavós",
+      "evidencia": "O batismo de Guilhermina (Meles, 1877) confirma António Aníbal, Bárbara dos Santos e os quatro avós Francisco António da Costa, Valentina Maria, José Joaquim e Doroteia de Jesus. Casamento em Meles (1902) confirma os pais de ambos. Batismo de António José (Lamalonga, 1903) confirma a origem do casal e os avós paternos; cita Maria de Jesus como avó materna, divergindo dos dois registros diretos de Guilhermina. O casamento de António Aníbal e Bárbara em Arcas (18/01/1876) foi localizado; tinham respectivamente 26 e 22 anos. Batismo de António (20/06/1849) identifica nascimento em 09/06/1849 e Francisco António e Valentina Roza. Casamento de Francisco e Valentina em Amendoeira (12/01/1848) e batismo do provável irmão José Manoel (1850) corroboram os nomes e origens.",
+      "limite": "Prioridade ao próprio batismo e casamento: Bárbara mantém-se na linha direta. Maria de Jesus permanece divergência, sem nova ligação. Grafias e datas manuscritas sujeitas à revisão. Nascimento de José Joaquim em 1875, óbitos e a ligação documental a Justina ainda requerem atos individuais. Leitura preliminar do livro de Lamalonga sem correspondência segura do batismo dele. Os atos de 1848–1850 divergem na grafia dos pentavós de 1877 (Costa/Fonte, Maria/Rosa); manter variantes sem duplicação. José Manoel fornece duas possíveis avós, ainda sem ligação segura.",
+      "proximo": "Localizar batismo de Bárbara em Nozelos/Arcas c. 1853–1854, batismos dos pais Francisco António e Valentina Roza em Meles/Amendoeira antes de 1848, óbitos dos tetravós e certidão de Justina no Brasil.",
       "fontes": [
         "meles-batismo-guilhermina-1877",
         "meles-casamento-martins-costa-1902",
@@ -2968,10 +3236,36 @@
         "fs-justina",
         "fs-guilhermina",
         "fs-jose-martins",
-        "lamalonga-batismos-1862-1877"
+        "lamalonga-batismos-1862-1877",
+        "arcas-casamento-anibal-santos-1876",
+        "meles-batismo-antonio-anibal-1849",
+        "amendoeira-casamento-francisco-valentina-1848",
+        "meles-batismo-jose-manoel-1850"
+      ]
+    },
+    {
+      "titulo": "Perpétua e Maria de Nazária — possíveis hexavós",
+      "status": "Pista paleográfica — não ligar à árvore ainda",
+      "evidencia": "O batismo de José Manoel em 09/08/1850 em Meles, filho de Francisco António e Valentina Roza, parece mencionar Perpétua de Amendoeira, avó paterna, e Maria de Nazária de Amendoeira, avó materna, com os avôs incógnitos. Nome e localidades dos pais coincidem com o casal de 1848 e 1849.",
+      "limite": "O batismo de António Aníbal diz que os avós eram incógnitos; as grafias e a identificação do irmão exigem conferência. Não criar relações de parentesco definitivo com as duas mulheres. Triagem visual parcial de 30/12/2026: Meles, volume 1803–1859, imagens 22–56 (c. 1816–1829; 35 imagens no total, incluindo a imagem 44 já consultada). As imagens 47–48 aparentam duplicação; 41–42 e partes de outras folhas estão muito deterioradas ou contêm notas administrativas. Não localizado batismo seguramente atribuível a Francisco António ou Valentina Rosa. Alguns Francisco, incluindo Francisco Xavier, aparecem com filiação legítima, sem correspondência com a pista de Perpétua. Em Amendoeira, permanece a triagem anterior: volume 1771–1826, imagens 122–130 (c. 1821–1825), e volume 1827–1860, imagens 3–9 (c. 1827–1832). A imagem 131 foi aberta, mas o visualizador exibiu “Sem pré-visualização disponível”; não foi examinada. As imagens manchadas ou de difícil leitura exigem releitura. Esta triagem não exclui pessoas nem datas. Nova rodada em 30/12/2026: identificados livros de óbitos catalogados em Ala (1794–1859, 1861–1865, 1862–1880, 1881–1882, 1883–1892) e Amendoeira (1770–1852, 1853–1859 e volumes posteriores). A descrição oficial indexada do livro de Meles de 1898 (PT/ADBGC/PRQ/MCD01/003/00015, 7 ficheiros) confirma a classificação sob Ala. O Digitarq ficou em carregamento e devolveu HTTP 429; a coleção alternativa do FamilySearch exigiu verificação humana. Buscas nominais públicas não revelaram correspondência segura. Nenhuma imagem nova foi efetivamente lida nesta rodada; a cobertura da edição anterior permanece. Nenhuma filiação ou óbito novo confirmado.",
+      "proximo": "Priorizar os óbitos em Ala a partir de 1848, especialmente 1862–1880, depois 1881–1892 e volumes anuais, verificando se os atos são de Meles. Conferir os óbitos de Amendoeira (1770–1852, 1853–1859 e posteriores) para Perpétua/Maria de Nazária, e buscar outros filhos do casal em Meles, imagens 101–116 (após o batismo de José Manoel; verificar a cronologia), e Amendoeira, volume 1848–1868. Usar a coleção alternativa do FamilySearch se acessível. Em Meles, prosseguir pelas imagens 21 e anteriores (especialmente 1803–1816) e 57 e seguintes, até antes de 1848; reler folhas deterioradas. Em Amendoeira, retomar pela imagem 121 e anteriores, e 131–133 do primeiro volume assim que o visualizador disponibilizar as imagens; rever 3–9 e seguir da 10 no segundo volume. Buscar Francisco (sem sobrenome ou António), filho de Perpétua ou de pais incógnitos; Valentina, Roza/Rosa ou Valentina Roza, filha de Maria de Nazária ou de pai incógnito. Considerar igualmente os óbitos do casal e das possíveis mães, e os batismos e casamentos de outros filhos, para confrontar a filiação. O intervalo inicial é hipótese de trabalho, não idade documentada.",
+      "fontes": [
+        "meles-batismo-jose-manoel-1850",
+        "meles-batismo-antonio-anibal-1849",
+        "amendoeira-casamento-francisco-valentina-1848",
+        "meles-batismo-guilhermina-1877",
+        "amendoeira-batismos-1771-1826",
+        "amendoeira-batismos-1827-1860",
+        "meles-batismos-1803-1859",
+        "ala-obitos-1794-1859",
+        "ala-obitos-1862-1880",
+        "ala-obitos-1883-1892",
+        "meles-obitos-1898",
+        "amendoeira-catalogo-obitos",
+        "fs-colecao-braganca"
       ]
     }
   ],
-  "atualizacao": "28/12/2026",
+  "atualizacao": "30/12/2026",
   "nota_privacidade": "A versão privada tem 76 pessoas. Novos colaterais sem idade histórica ou falecimento seguro não são publicados. Os nomes de pessoas potencialmente vivas já presentes na base pública são preservados apenas com parentesco, sem datas, cidades ou notas. A página de compartilhamento anonimiza esses nomes."
 }
